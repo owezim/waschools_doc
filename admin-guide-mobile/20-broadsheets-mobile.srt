@@ -1,0 +1,95 @@
+1
+00:00:16,455 --> 00:00:37,024
+Step 1: Open Term broadsheet. Tap the ☰ button at the top right to open the menu. Open Exam & performance, then Term broadsheet. All students' subject scores for one term in a single sheet.
+
+2
+00:00:37,542 --> 00:00:42,678
+Step 2: Session. Choose the session.
+
+3
+00:00:43,186 --> 00:00:48,328
+Step 3: Term. Choose the term.
+
+4
+00:00:48,834 --> 00:00:53,977
+Step 4: Class. Choose the class.
+
+5
+00:00:54,498 --> 00:00:59,665
+Step 5: Arm / Section. Choose the arm / section.
+
+6
+00:01:00,171 --> 00:01:07,648
+Step 6: Button: Generate report. Click Generate report to apply what you entered. (Not clicked in this recording.)
+
+7
+00:01:12,151 --> 00:01:19,634
+Step 7: Open Cumulative broadsheet. Open Exam & performance, then Cumulative broadsheet. Scores across all terms of the year in one sheet.
+
+8
+00:01:20,139 --> 00:01:25,276
+Step 8: Session. Choose the session.
+
+9
+00:01:25,783 --> 00:01:30,908
+Step 9: Class. Choose the class.
+
+10
+00:01:31,411 --> 00:01:36,548
+Step 10: Arm / Section. Choose the arm / section.
+
+11
+00:01:37,051 --> 00:01:42,175
+Step 11: Subject (optional). Choose the subject (optional).
+
+12
+00:01:42,682 --> 00:01:50,056
+Step 12: Button: Generate report. Click Generate report to apply what you entered. (Not clicked in this recording.)
+
+13
+00:01:54,507 --> 00:02:02,352
+Step 13: Open Section performance. Open Exam & performance, then Arm / Section performance. Compare how each section (arm) of a class performed.
+
+14
+00:02:02,859 --> 00:02:08,002
+Step 14: Session. Choose the session.
+
+15
+00:02:08,505 --> 00:02:13,617
+Step 15: Term. Choose the term.
+
+16
+00:02:14,120 --> 00:02:19,239
+Step 16: Class. Choose the class.
+
+17
+00:02:19,743 --> 00:02:24,871
+Step 17: Arm / Section. Choose the arm / section.
+
+18
+00:02:25,374 --> 00:02:32,752
+Step 18: Button: Generate report. Click Generate report to apply what you entered. (Not clicked in this recording.)
+
+19
+00:02:36,976 --> 00:02:44,407
+Step 19: Open Class performance. Open Exam & performance, then Class performance. See overall performance of a class and its subjects.
+
+20
+00:02:44,914 --> 00:02:50,050
+Step 20: Session. Choose the session.
+
+21
+00:02:50,552 --> 00:02:55,692
+Step 21: Term. Choose the term.
+
+22
+00:02:56,199 --> 00:03:01,322
+Step 22: Class. Choose the class.
+
+23
+00:03:01,834 --> 00:03:06,957
+Step 23: Arm / Section. Choose the arm / section.
+
+24
+00:03:07,460 --> 00:03:14,835
+Step 24: Button: Generate report. Click Generate report to apply what you entered. (Not clicked in this recording.)

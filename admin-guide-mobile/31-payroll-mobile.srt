@@ -1,0 +1,31 @@
+1
+00:00:17,062 --> 00:00:37,560
+Step 1: Open Payroll. Tap the ☰ button at the top right to open the menu. Open Institutional finance, Payroll, then Manage payroll. Generate and review monthly salary payments.
+
+2
+00:00:38,084 --> 00:00:43,902
+Step 2: Select month. Choose the select month. This field is required.
+
+3
+00:00:44,406 --> 00:00:52,720
+Step 3: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+4
+00:00:57,950 --> 00:01:05,472
+Step 4: Open Payroll settings. Open Institutional finance, Payroll, then Payroll settings. Set allowances, deductions and pay rules.
+
+5
+00:01:05,975 --> 00:01:11,332
+Step 5: Name. Enter the name. This field is required.
+
+6
+00:01:11,837 --> 00:01:17,003
+Step 6: Fixed amount. Enter the fixed amount.
+
+7
+00:01:17,513 --> 00:01:24,686
+Step 7: Button: Submit. Click Submit to apply what you entered. (Not clicked in this recording.)
+
+8
+00:01:25,190 --> 00:01:34,434
+Step 8: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)

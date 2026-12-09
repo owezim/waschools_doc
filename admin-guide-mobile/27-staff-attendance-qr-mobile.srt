@@ -1,0 +1,127 @@
+1
+00:00:17,790 --> 00:00:38,368
+Step 1: Open Staff attendance. Tap the ☰ button at the top right to open the menu. Open Personnel management, then Staff attendance. Record or review daily staff attendance.
+
+2
+00:00:38,890 --> 00:00:44,042
+Step 2: Holiday. Fill in the holiday.
+
+3
+00:00:44,548 --> 00:00:53,826
+Step 3: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+4
+00:01:02,217 --> 00:01:09,400
+Step 4: Open Today's QR attendance. Open Personnel management, QR attendance, then Today's attendance. See who has scanned in today.
+
+5
+00:01:09,914 --> 00:01:16,364
+Step 5: Button: Search. Click Search to load the results for the options you chose.
+
+6
+00:01:16,878 --> 00:01:26,257
+Step 6: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+7
+00:01:30,586 --> 00:01:38,112
+Step 7: Open QR attendance register. Open Personnel management, QR attendance, then Attendance register. The full register of QR check-ins.
+
+8
+00:01:38,616 --> 00:01:43,821
+Step 8: Date. Pick the date.
+
+9
+00:01:44,346 --> 00:01:49,482
+Step 9: Staff Shift. Choose the staff shift.
+
+10
+00:01:49,992 --> 00:01:55,137
+Step 10: Status. Choose the status.
+
+11
+00:01:55,663 --> 00:02:00,848
+Step 11: Source. Choose the source.
+
+12
+00:02:01,374 --> 00:02:09,107
+Step 12: Tab: Day View. The Day View tab. Open it to see and change those settings.
+
+13
+00:02:09,610 --> 00:02:17,515
+Step 13: Tab: Month Matrix. The Month Matrix tab. Open it to see and change those settings.
+
+14
+00:02:18,023 --> 00:02:24,458
+Step 14: Button: Search. Click Search to load the results for the options you chose.
+
+15
+00:02:24,964 --> 00:02:34,316
+Step 15: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+16
+00:02:38,634 --> 00:02:46,723
+Step 16: Open QR attendance reports. Open Personnel management, QR attendance, then Attendance reports. Reports on lateness, absence and hours worked.
+
+17
+00:02:47,226 --> 00:02:53,822
+Step 17: From date. Pick the from date.
+
+18
+00:02:54,340 --> 00:02:59,501
+Step 18: To date. Pick the to date.
+
+19
+00:03:00,011 --> 00:03:05,168
+Step 19: Staff. Choose the staff.
+
+20
+00:03:05,671 --> 00:03:10,820
+Step 20: Staff Shift. Choose the staff shift.
+
+21
+00:03:11,324 --> 00:03:17,711
+Step 21: Tab: Date-wise. The Date-wise tab. Open it to see and change those settings.
+
+22
+00:03:18,252 --> 00:03:24,706
+Step 22: Tab: Staff-wise. The Staff-wise tab. Open it to see and change those settings.
+
+23
+00:03:25,216 --> 00:03:31,602
+Step 23: Tab: Shift-wise. The Shift-wise tab. Open it to see and change those settings.
+
+24
+00:03:32,114 --> 00:03:38,582
+Step 24: Tab: Status-wise. The Status-wise tab. Open it to see and change those settings.
+
+25
+00:03:39,094 --> 00:03:45,371
+Step 25: Button: Search. Click Search to load the results for the options you chose.
+
+26
+00:03:45,876 --> 00:03:55,174
+Step 26: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+27
+00:04:03,760 --> 00:04:11,994
+Step 27: Open QR attendance settings. Open Personnel management, QR attendance, then QR attendance settings. Set working hours, grace period and QR rules.
+
+28
+00:04:12,500 --> 00:04:18,364
+Step 28: School Start Time. Set the school start time. This field is required.
+
+29
+00:04:18,867 --> 00:04:24,618
+Step 29: School End Time. Set the school end time. This field is required.
+
+30
+00:04:25,122 --> 00:04:30,268
+Step 30: Finalization Runs At. Fill in the finalization runs at.
+
+31
+00:04:30,778 --> 00:04:36,368
+Step 31: Latitude. Fill in the latitude. This field is required.
+
+32
+00:04:36,872 --> 00:04:44,990
+Step 32: Button: Save Settings. Click Save Settings to apply what you entered. (Not clicked in this recording.)

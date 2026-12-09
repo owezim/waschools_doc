@@ -1,0 +1,135 @@
+1
+00:00:18,589 --> 00:00:40,367
+Step 1: Open Admission enquiries. Tap the ☰ button at the top right to open the menu. Open Academic management, Students, then Admission enquiries. Applications submitted through the website appear here for review.
+
+2
+00:00:40,897 --> 00:00:46,280
+Step 2: Class. Choose the class. This field is required.
+
+3
+00:00:46,783 --> 00:00:52,564
+Step 3: Assign class section. Choose the class section. This field is required.
+
+4
+00:00:53,075 --> 00:01:02,312
+Step 4: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+5
+00:01:06,430 --> 00:01:14,044
+Step 5: Open Add bulk data. Open Academic management, Students, then Add bulk data. Upload many students at once from a spreadsheet.
+
+6
+00:01:14,547 --> 00:01:20,236
+Step 6: Session Year. Choose the school year. This field is required.
+
+7
+00:01:20,739 --> 00:01:26,541
+Step 7: Class section. Choose the class section. This field is required.
+
+8
+00:01:27,077 --> 00:01:32,769
+Step 8: File upload. Upload the file upload. This field is required.
+
+9
+00:01:33,273 --> 00:01:40,204
+Step 9: Button: Submit. Click Submit to apply what you entered. (Not clicked in this recording.)
+
+10
+00:01:46,234 --> 00:01:54,807
+Step 10: Open Guardians. Open Academic management, Students, then Guardian. View and edit guardians (parents), and see which children belong to them.
+
+11
+00:01:55,311 --> 00:02:00,677
+Step 11: Class. Choose the class. This field is required.
+
+12
+00:02:01,181 --> 00:02:06,954
+Step 12: Class section. Choose the class section. This field is required.
+
+13
+00:02:07,457 --> 00:02:16,737
+Step 13: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+14
+00:02:23,340 --> 00:02:30,992
+Step 14: Open Assign roll numbers. Open Academic management, Students, then Assign roll number. Give each student in a class a roll number.
+
+15
+00:02:31,495 --> 00:02:42,946
+Step 15: Class section. Choose the class section.
+
+16
+00:02:43,450 --> 00:02:48,596
+Step 16: Sort by. Choose the sort by.
+
+17
+00:02:49,103 --> 00:02:54,248
+Step 17: Order by. Choose the order by.
+
+18
+00:02:54,755 --> 00:03:01,719
+Step 18: Button: Submit. Click Submit to apply what you entered. (Not clicked in this recording.)
+
+19
+00:03:02,223 --> 00:03:11,475
+Step 19: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+20
+00:03:16,755 --> 00:03:24,323
+Step 20: Open Upload profile images. Open Academic management, Students, then Upload profile images. Upload photos for many students at once.
+
+21
+00:03:24,827 --> 00:03:34,143
+Step 21: Class section. Choose the class section. This field is required.
+
+22
+00:03:34,655 --> 00:03:41,599
+Step 22: Button: Submit. Click Submit to apply what you entered. (Not clicked in this recording.)
+
+23
+00:03:42,103 --> 00:03:51,323
+Step 23: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+24
+00:03:58,154 --> 00:04:06,374
+Step 24: Open Assign elective subjects. Open Academic management, Students, then Assign elective subject. Choose which elective subjects each student takes.
+
+25
+00:04:06,890 --> 00:04:15,612
+Step 25: Class section. Choose the class section.
+
+26
+00:04:16,115 --> 00:04:21,287
+Step 26: Elective subjects. Choose the elective subjects.
+
+27
+00:04:21,795 --> 00:04:26,935
+Step 27: Status. Choose the status.
+
+28
+00:04:27,437 --> 00:04:36,670
+Step 28: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+29
+00:04:42,924 --> 00:04:51,904
+Step 29: Open Transfer student. Open Academic management, Students, then Transfer student. Move a student from one class section to another within the same session.
+
+30
+00:04:52,408 --> 00:04:58,186
+Step 30: Current class section. Choose the class section. This field is required.
+
+31
+00:04:58,691 --> 00:05:04,507
+Step 31: Transfer class section. Choose the class section. This field is required.
+
+32
+00:05:05,012 --> 00:05:14,244
+Step 32: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+33
+00:05:21,232 --> 00:05:29,362
+Step 33: Open Reset student password. Open Academic management, Students, then Students reset password. Reset a student's login password to the default.
+
+34
+00:05:29,875 --> 00:05:39,101
+Step 34: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)

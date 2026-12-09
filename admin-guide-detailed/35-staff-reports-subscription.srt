@@ -1,0 +1,31 @@
+1
+00:00:16,241 --> 00:00:22,411
+Step 1: Open Teacher reports. Open Reports, then Teacher reports. Reports on teachers and their classes.
+
+2
+00:00:22,933 --> 00:00:32,057
+Step 2: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+3
+00:00:38,380 --> 00:00:43,710
+Step 3: Open Staff reports. Open Reports, then Staff reports. Reports on staff members.
+
+4
+00:00:44,213 --> 00:00:53,340
+Step 4: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+5
+00:00:58,459 --> 00:01:05,355
+Step 5: Open Subscription history. Open Subscription & plans, then Subscription. The school's current plan and past payments.
+
+6
+00:01:05,877 --> 00:01:14,998
+Step 6: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+7
+00:01:21,418 --> 00:01:27,042
+Step 7: Open Plans. Open Subscription & plans, then Plans. Compare plans and upgrade.
+
+8
+00:01:31,677 --> 00:01:38,058
+Step 8: Open Add-ons. Open Subscription & plans, then Addons. Extra features you can add to your plan.

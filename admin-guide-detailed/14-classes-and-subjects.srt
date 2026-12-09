@@ -1,0 +1,75 @@
+1
+00:00:15,927 --> 00:00:24,899
+Step 1: Open Classes. Open Academic management, Academics, then Class. Create a class by choosing its medium, name, sections and optional stream or shift.
+
+2
+00:00:25,407 --> 00:00:30,612
+Step 2: Name. Enter the name. This field is required.
+
+3
+00:00:31,116 --> 00:00:35,274
+Step 3: Shift (Optional). Choose the shift (optional).
+
+4
+00:00:35,777 --> 00:00:39,943
+Step 4: Stream (Optional). Choose the stream (optional).
+
+5
+00:00:40,447 --> 00:00:47,813
+Step 5: Button: Submit. Click Submit to apply what you entered. (Not clicked in this recording.)
+
+6
+00:00:48,316 --> 00:00:57,462
+Step 6: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+7
+00:01:07,707 --> 00:01:16,323
+Step 7: Open Syllabus. Open Academic management, Academics, then Syllabus. Upload the syllabus for a subject so teachers and students can read it.
+
+8
+00:01:16,851 --> 00:01:22,109
+Step 8: Class. Choose the class. This field is required.
+
+9
+00:01:22,614 --> 00:01:27,965
+Step 9: Subject. Choose the subject. This field is required.
+
+10
+00:01:28,473 --> 00:01:33,916
+Step 10: Title. Enter a short title. This field is required.
+
+11
+00:01:34,424 --> 00:01:41,244
+Step 11: Button: Submit. Click Submit to apply what you entered. (Not clicked in this recording.)
+
+12
+00:01:41,747 --> 00:01:50,886
+Step 12: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+13
+00:01:56,690 --> 00:02:06,140
+Step 13: Open Class subjects. Open Academic management, Academics, then Class subject. Choose which subjects each class studies, and whether each is compulsory or elective.
+
+14
+00:02:06,643 --> 00:02:11,800
+Step 14: Medium. Choose the medium, for example English.
+
+15
+00:02:12,303 --> 00:02:21,416
+Step 15: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+16
+00:02:27,337 --> 00:02:36,645
+Step 16: Open Class sections and teachers. Open Academic management, Academics, then Class section & teachers. Assign a class teacher and the subject teachers to each class section.
+
+17
+00:02:37,149 --> 00:02:42,208
+Step 17: Class. Choose the class.
+
+18
+00:02:42,710 --> 00:02:47,708
+Step 18: Term. Choose the term.
+
+19
+00:02:48,211 --> 00:02:57,305
+Step 19: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)

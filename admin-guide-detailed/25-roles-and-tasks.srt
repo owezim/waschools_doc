@@ -1,0 +1,27 @@
+1
+00:00:13,982 --> 00:00:22,079
+Step 1: Open Roles and permissions. Open Personnel management, then Role & permission. Create a role and tick exactly the actions it is allowed to do.
+
+2
+00:00:22,586 --> 00:00:31,698
+Step 2: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+3
+00:00:38,377 --> 00:00:45,138
+Step 3: Open Tasks. Open Personnel management, then Tasks. Assign tasks to staff and track their progress.
+
+4
+00:00:45,652 --> 00:00:50,699
+Step 4: Task type. Choose the task type.
+
+5
+00:00:51,202 --> 00:00:56,243
+Step 5: Status. Choose the status.
+
+6
+00:00:56,747 --> 00:01:01,762
+Step 6: Staff. Choose the staff.
+
+7
+00:01:02,269 --> 00:01:11,377
+Step 7: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)

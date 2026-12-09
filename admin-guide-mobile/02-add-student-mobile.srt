@@ -1,0 +1,63 @@
+1
+00:00:17,907 --> 00:00:36,466
+Step 1: Open Students admission. Tap the ☰ button at the top right to open the menu. In the menu open Academic management, then Students, then Students admission.
+
+2
+00:00:36,994 --> 00:00:44,554
+Step 2: GR number. The GR (admission) number is generated automatically. You normally do not change it.
+
+3
+00:00:45,057 --> 00:00:51,712
+Step 3: Class section. Choose the class and arm the student joins, for example JSS 1 - A.
+
+4
+00:00:52,216 --> 00:00:59,955
+Step 4: Session year. Choose the school year the student is admitted into. It is normally the current session.
+
+5
+00:01:00,459 --> 00:01:05,733
+Step 5: Admission date. Pick the date the student was admitted.
+
+6
+00:01:06,237 --> 00:01:15,875
+Step 6: Status: Active or Inactive. Active students count toward your subscription and appear in registers. Keep a student Inactive until they are ready to start.
+
+7
+00:01:16,378 --> 00:01:24,385
+Step 7: First name. Type the student's first name. (Sample text only; nothing is saved in this recording.)
+
+8
+00:01:24,891 --> 00:01:30,494
+Step 8: Last name. Type the student's last name.
+
+9
+00:01:31,006 --> 00:01:36,149
+Step 9: Date of birth. Pick the student's date of birth.
+
+10
+00:01:36,653 --> 00:01:41,823
+Step 10: Gender. Choose Male or Female.
+
+11
+00:01:42,326 --> 00:01:47,504
+Step 11: Photo (optional). Click Upload to add a passport photo.
+
+12
+00:01:48,006 --> 00:01:55,008
+Step 12: Mobile number. Choose the country code and enter a mobile number if the student has one.
+
+13
+00:01:55,515 --> 00:02:01,558
+Step 13: Addresses. Enter the current address, then the permanent address.
+
+14
+00:02:02,061 --> 00:02:12,998
+Step 14: Guardian email. Search for an existing guardian by email. If the guardian has another child at the school they are found here, otherwise you enter new guardian details.
+
+15
+00:02:13,501 --> 00:02:23,720
+Step 15: Guardian details. Enter the guardian's first name, last name, mobile number, gender and other details. The guardian uses these to log in to the parent app.
+
+16
+00:02:24,233 --> 00:02:33,939
+Step 16: Save the student. Scroll to the bottom and click Submit to save. The student then appears under Student details. (Not clicked in this recording.)

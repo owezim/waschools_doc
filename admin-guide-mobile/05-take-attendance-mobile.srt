@@ -1,0 +1,19 @@
+1
+00:00:20,789 --> 00:00:43,274
+Step 1: Open Attendance. Tap the ☰ button at the top right to open the menu. Open Academic calendar, Attendance, then Add attendance.
+
+2
+00:00:43,797 --> 00:00:52,992
+Step 2: Choose the class section. Select the class you are taking attendance for.
+
+3
+00:00:53,495 --> 00:01:01,481
+Step 3: The class register. Every student in the class is listed. For each one choose Present or Absent. (Names blurred.)
+
+4
+00:01:01,986 --> 00:01:08,835
+Step 4: Notify parents. Tick this to send a notification to the guardians of absent students.
+
+5
+00:01:09,341 --> 00:01:15,488
+Step 5: Submit. Click Submit to save the day's attendance. (Not clicked in this recording.)

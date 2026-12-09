@@ -1,0 +1,75 @@
+1
+00:00:17,330 --> 00:00:24,954
+Step 1: Open Notifications. Open Communication & media, then Notification. Send a push notification to students, parents or teachers.
+
+2
+00:00:25,460 --> 00:00:30,890
+Step 2: Title. Enter a short title. This field is required.
+
+3
+00:00:31,394 --> 00:00:36,761
+Step 3: Message. Write the message. This field is required.
+
+4
+00:00:37,274 --> 00:00:42,296
+Step 4: Image. Upload the image.
+
+5
+00:00:42,802 --> 00:00:49,617
+Step 5: Button: Submit. Click Submit to apply what you entered. (Not clicked in this recording.)
+
+6
+00:00:50,121 --> 00:00:59,246
+Step 6: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+7
+00:01:06,176 --> 00:01:12,774
+Step 7: Open Sliders. Open Communication & media, then Sliders. Manage the banner images on the home page.
+
+8
+00:01:13,277 --> 00:01:18,575
+Step 8: Image. Upload the image. This field is required.
+
+9
+00:01:19,079 --> 00:01:24,566
+Step 9: (recommended size: 1920 x 1080). Upload the (recommended size: 1920 x 1080).
+
+10
+00:01:25,075 --> 00:01:30,073
+Step 10: Link. Fill in the link.
+
+11
+00:01:30,575 --> 00:01:37,392
+Step 11: Button: Submit. Click Submit to apply what you entered. (Not clicked in this recording.)
+
+12
+00:01:37,898 --> 00:01:47,007
+Step 12: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+13
+00:01:51,753 --> 00:01:58,233
+Step 13: Open Gallery. Open Communication & media, then Gallery. Create photo albums and upload pictures.
+
+14
+00:01:58,736 --> 00:02:04,138
+Step 14: Title. Enter a short title. This field is required.
+
+15
+00:02:04,643 --> 00:02:09,637
+Step 15: Description. Optionally add a description.
+
+16
+00:02:10,139 --> 00:02:16,734
+Step 16: Thumbnail * ( jpg,svg,jpeg,png ). Upload the thumbnail * ( jpg,svg,jpeg,png ). This field is required.
+
+17
+00:02:17,237 --> 00:02:21,756
+Step 17: Images (Upload multiple images). Upload the images (upload multiple images).
+
+18
+00:02:22,259 --> 00:02:29,070
+Step 18: Button: Submit. Click Submit to apply what you entered. (Not clicked in this recording.)
+
+19
+00:02:29,573 --> 00:02:38,726
+Step 19: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)

@@ -1,0 +1,23 @@
+1
+00:00:18,816 --> 00:00:37,481
+Step 1: Open Student details. Tap the ☰ button at the top right to open the menu. Open Academic management, Students, then Student details.
+
+2
+00:00:38,023 --> 00:00:47,635
+Step 2: Choose a class. Pick the Class section whose students you want to see.
+
+3
+00:00:48,140 --> 00:00:59,257
+Step 3: The student list. The students of that class appear in a table with name, date of birth, class section, roll number, admission date and guardian. (Details are blurred here.)
+
+4
+00:00:59,760 --> 00:01:06,579
+Step 4: Search. Type a name or number in the Search box to filter the list instantly.
+
+5
+00:01:07,086 --> 00:01:15,584
+Step 5: Active and Inactive students. Use the Active and Inactive links to switch between students currently attending and those who are not.
+
+6
+00:01:16,095 --> 00:01:23,744
+Step 6: Actions. The Action column lets you edit a student, change their status, or open their details.

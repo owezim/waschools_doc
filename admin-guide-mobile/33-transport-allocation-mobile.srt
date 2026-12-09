@@ -1,0 +1,83 @@
+1
+00:00:19,405 --> 00:00:39,927
+Step 1: Open Route vehicles. Tap the ☰ button at the top right to open the menu. Open Transportation module, then Route vehicles. Assign a vehicle, driver and helper to each route.
+
+2
+00:00:40,434 --> 00:00:45,864
+Step 2: Route. Choose the route. This field is required.
+
+3
+00:00:46,367 --> 00:00:51,872
+Step 3: Vehicle. Choose the vehicle. This field is required.
+
+4
+00:00:52,375 --> 00:00:58,014
+Step 4: Driver. Choose the driver. This field is required.
+
+5
+00:00:58,523 --> 00:01:03,971
+Step 5: Helper. Choose the helper. This field is required.
+
+6
+00:01:04,482 --> 00:01:10,614
+Step 6: Pickup trip start time. Set the pickup trip start time. This field is required.
+
+7
+00:01:11,119 --> 00:01:18,333
+Step 7: Button: Submit. Click Submit to apply what you entered. (Not clicked in this recording.)
+
+8
+00:01:18,836 --> 00:01:28,159
+Step 8: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+9
+00:01:33,062 --> 00:01:40,111
+Step 9: Open Transport allocation. Open Transportation module, then Allocation. Approve and assign students' transport requests.
+
+10
+00:01:40,635 --> 00:01:45,850
+Step 10: Pickup point. Choose the pickup point.
+
+11
+00:01:46,354 --> 00:01:51,647
+Step 11: Vehicle route. Choose the vehicle route.
+
+12
+00:01:52,151 --> 00:01:57,305
+Step 12: Include amount. Enter the include amount.
+
+13
+00:01:57,814 --> 00:02:07,082
+Step 13: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+14
+00:02:11,814 --> 00:02:18,717
+Step 14: Open Transport expenses. Open Transportation module, then Expenses. Record fuel, repairs and other transport costs.
+
+15
+00:02:19,219 --> 00:02:25,154
+Step 15: Select vehicle. Choose the select vehicle. This field is required.
+
+16
+00:02:25,658 --> 00:02:31,589
+Step 16: Select category. Choose the select category. This field is required.
+
+17
+00:02:32,096 --> 00:02:37,755
+Step 17: Title. Enter a short title. This field is required.
+
+18
+00:02:38,261 --> 00:02:43,553
+Step 18: Reference no.. Fill in the reference no..
+
+19
+00:02:44,061 --> 00:02:49,512
+Step 19: Amount. Enter the amount. This field is required.
+
+20
+00:02:50,016 --> 00:02:57,552
+Step 20: Button: Submit. Click Submit to apply what you entered. (Not clicked in this recording.)
+
+21
+00:02:58,056 --> 00:03:07,490
+Step 21: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)

@@ -1,0 +1,35 @@
+1
+00:00:10,426 --> 00:00:17,556
+Step 1: Open the login page. Go to your school website and click Login in the top menu, or open the /login address directly.
+
+2
+00:00:18,073 --> 00:00:27,420
+Step 2: Enter your email address. Type the email address your school registered for you. (Blurred in this recording for privacy.)
+
+3
+00:00:27,946 --> 00:00:37,595
+Step 3: Enter your password. Type your password. It shows as dots. If you forget it, use the "Forgot password?" link below the form.
+
+4
+00:00:38,098 --> 00:00:44,978
+Step 4: School code. The School Code is already filled in for your school. Leave it unchanged.
+
+5
+00:00:45,481 --> 00:00:58,607
+Step 5: Click Sign in. Click the Sign in button. If the details are right you are taken to the Dashboard.
+
+6
+00:00:59,110 --> 00:01:07,994
+Step 6: Search the menu. Use the Search menu box at the top of the left menu to jump quickly to any screen, for example type "attendance".
+
+7
+00:01:08,498 --> 00:01:18,129
+Step 7: The dashboard. The Dashboard summarises your school: students, teachers, classes and recent activity. It is the first screen after every login.
+
+8
+00:01:18,634 --> 00:01:31,505
+Step 8: The left menu. The left menu groups everything you manage: Academic management, Academic calendar, Exam & performance, Communication & media, Personnel management, Institutional finance, Reports and Settings.
+
+9
+00:01:32,008 --> 00:01:42,213
+Step 9: Session year and term. The top bar shows the active session year and term, for example 2026/2027 First Term. What you see on most screens belongs to this session.

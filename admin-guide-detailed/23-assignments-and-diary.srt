@@ -1,0 +1,63 @@
+1
+00:00:16,628 --> 00:00:24,282
+Step 1: Open Assignment submissions. Open Exam & performance, Assignment, then Assignment submission. See and mark the work students submitted.
+
+2
+00:00:24,785 --> 00:00:29,809
+Step 2: Class section. Choose the class section.
+
+3
+00:00:30,313 --> 00:00:35,341
+Step 3: Subject. Choose the subject.
+
+4
+00:00:35,846 --> 00:00:44,979
+Step 4: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+5
+00:00:50,086 --> 00:00:58,896
+Step 5: Open Diary categories. Open Communication & media, Student diary, then Diary category. Create categories for diary entries, such as Positive or Warning.
+
+6
+00:00:59,399 --> 00:01:04,583
+Step 6: Name. Enter the name. This field is required.
+
+7
+00:01:05,089 --> 00:01:11,910
+Step 7: Button: Submit. Click Submit to apply what you entered. (Not clicked in this recording.)
+
+8
+00:01:12,413 --> 00:01:21,532
+Step 8: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+9
+00:01:31,505 --> 00:01:39,287
+Step 9: Open Diaries. Open Communication & media, Student diary, then Manage diaries. Write a diary note for one or more students.
+
+10
+00:01:39,802 --> 00:01:45,285
+Step 10: Title. Enter a short title. This field is required.
+
+11
+00:01:45,808 --> 00:01:51,511
+Step 11: Diary category. Choose the diary category. This field is required.
+
+12
+00:01:52,014 --> 00:01:57,685
+Step 12: Class section. Choose the class section. This field is required.
+
+13
+00:01:58,189 --> 00:02:03,201
+Step 13: Subject. Choose the subject.
+
+14
+00:02:03,706 --> 00:02:08,711
+Step 14: Date. Pick the date.
+
+15
+00:02:09,214 --> 00:02:16,362
+Step 15: Button: Submit. Click Submit to apply what you entered. (Not clicked in this recording.)
+
+16
+00:02:16,873 --> 00:02:26,035
+Step 16: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)

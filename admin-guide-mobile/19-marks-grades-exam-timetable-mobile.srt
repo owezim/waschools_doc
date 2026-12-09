@@ -1,0 +1,71 @@
+1
+00:00:22,782 --> 00:00:58,483
+Step 1: Open Track exam marks. Tap the ☰ button at the top right to open the menu. Open Exam & performance, Offline exam, then Track exam marks. See which marks have been entered and which are still missing.
+
+2
+00:00:59,014 --> 00:01:10,593
+Step 2: Medium. Choose the medium, for example English.
+
+3
+00:01:11,096 --> 00:01:20,390
+Step 3: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+4
+00:01:36,251 --> 00:01:44,538
+Step 4: Open Bulk upload marks. Open Exam & performance, Offline exam, then Bulk upload exam marks. Upload marks for a whole class from a spreadsheet.
+
+5
+00:01:45,042 --> 00:01:50,815
+Step 5: Class section. Choose the class section. This field is required.
+
+6
+00:01:51,322 --> 00:01:56,711
+Step 6: Exams. Choose the exams. This field is required.
+
+7
+00:01:57,215 --> 00:02:02,713
+Step 7: Subject. Choose the subject. This field is required.
+
+8
+00:02:03,232 --> 00:02:08,968
+Step 8: File upload. Upload the file upload. This field is required.
+
+9
+00:02:09,472 --> 00:02:16,406
+Step 9: Button: Submit. Click Submit to apply what you entered. (Not clicked in this recording.)
+
+10
+00:02:22,561 --> 00:02:30,051
+Step 10: Open Exam timetable. Open Exam & performance, Offline exam, then Timetable. Set the date, time and room of each exam paper.
+
+11
+00:02:30,558 --> 00:02:35,682
+Step 11: Class section. Choose the class section.
+
+12
+00:02:36,192 --> 00:02:41,323
+Step 12: Exam. Choose the exam.
+
+13
+00:02:41,831 --> 00:02:51,066
+Step 13: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+14
+00:02:55,626 --> 00:03:02,820
+Step 14: Open Grades. Open Exam & performance, then Exam grade. Define the grading scale, for example A = 70 to 100.
+
+15
+00:03:03,326 --> 00:03:08,450
+Step 15: Starting range. Enter the number for starting range.
+
+16
+00:03:08,951 --> 00:03:14,079
+Step 16: Ending range. Enter the number for ending range.
+
+17
+00:03:14,582 --> 00:03:19,698
+Step 17: Grade. Fill in the grade.
+
+18
+00:03:20,201 --> 00:03:27,129
+Step 18: Button: Submit. Click Submit to apply what you entered. (Not clicked in this recording.)

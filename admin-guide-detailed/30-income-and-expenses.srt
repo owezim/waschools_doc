@@ -1,0 +1,103 @@
+1
+00:00:13,216 --> 00:00:20,320
+Step 1: Open Expense dashboard. Open Institutional finance, Expense, then Expense dashboard. Charts and totals of money spent.
+
+2
+00:00:20,832 --> 00:00:29,932
+Step 2: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+3
+00:00:34,900 --> 00:00:42,564
+Step 3: Open Expense categories. Open Institutional finance, Expense, then Manage category. Create categories such as Utilities or Repairs.
+
+4
+00:00:43,071 --> 00:00:48,246
+Step 4: Name. Enter the name. This field is required.
+
+5
+00:00:48,753 --> 00:00:53,776
+Step 5: Description. Optionally add a description.
+
+6
+00:00:54,283 --> 00:01:01,104
+Step 6: Button: Submit. Click Submit to apply what you entered. (Not clicked in this recording.)
+
+7
+00:01:01,611 --> 00:01:10,724
+Step 7: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+8
+00:01:14,987 --> 00:01:22,803
+Step 8: Open Expenses. Open Institutional finance, Expense, then Manage expense. Record each expense with date, amount and category.
+
+9
+00:01:23,313 --> 00:01:29,074
+Step 9: Select category. Choose the select category. This field is required.
+
+10
+00:01:29,578 --> 00:01:34,984
+Step 10: Title. Enter a short title. This field is required.
+
+11
+00:01:35,487 --> 00:01:40,513
+Step 11: Reference no.. Fill in the reference no..
+
+12
+00:01:41,016 --> 00:01:48,490
+Step 12: Button: Submit. Click Submit to apply what you entered. (Not clicked in this recording.)
+
+13
+00:01:48,993 --> 00:01:58,098
+Step 13: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+14
+00:02:01,603 --> 00:02:08,718
+Step 14: Open Income dashboard. Open Institutional finance, Income, then Income dashboard. Charts and totals of money received.
+
+15
+00:02:09,225 --> 00:02:18,332
+Step 15: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+16
+00:02:22,913 --> 00:02:29,976
+Step 16: Open Income categories. Open Institutional finance, Income, then Manage category. Create categories such as Donations.
+
+17
+00:02:30,482 --> 00:02:35,658
+Step 17: Name. Enter the name. This field is required.
+
+18
+00:02:36,160 --> 00:02:41,174
+Step 18: Description. Optionally add a description.
+
+19
+00:02:41,678 --> 00:02:48,492
+Step 19: Button: Submit. Click Submit to apply what you entered. (Not clicked in this recording.)
+
+20
+00:02:49,007 --> 00:02:58,123
+Step 20: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+21
+00:03:02,773 --> 00:03:10,678
+Step 21: Open Income. Open Institutional finance, Income, then Manage income. Record each income item with date, amount and category.
+
+22
+00:03:11,181 --> 00:03:16,763
+Step 22: Session year. Choose the school year. This field is required.
+
+23
+00:03:17,268 --> 00:03:23,039
+Step 23: Select category. Choose the select category. This field is required.
+
+24
+00:03:23,543 --> 00:03:29,006
+Step 24: Title. Enter a short title. This field is required.
+
+25
+00:03:29,509 --> 00:03:36,564
+Step 25: Button: Submit. Click Submit to apply what you entered. (Not clicked in this recording.)
+
+26
+00:03:37,072 --> 00:03:46,188
+Step 26: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)

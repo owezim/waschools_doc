@@ -1,0 +1,43 @@
+1
+00:00:34,214 --> 00:01:17,965
+Step 1: Open Manage exam. Tap the ☰ button at the top right to open the menu. Open Exam & performance, Offline exam, then Manage exam.
+
+2
+00:01:18,489 --> 00:01:26,510
+Step 2: Exam name. Type a name for the exam, for example First Term Test. (Sample text, not saved.)
+
+3
+00:01:27,022 --> 00:01:33,140
+Step 3: Classes. Choose the classes taking the exam, or tick Select all.
+
+4
+00:01:33,643 --> 00:01:38,774
+Step 4: Term. Choose the term the exam belongs to.
+
+5
+00:01:39,278 --> 00:01:44,429
+Step 5: Description. Optionally add a short description.
+
+6
+00:01:44,934 --> 00:01:53,634
+Step 6: Existing exams. Exams already created are listed below, where you can edit them or publish results.
+
+7
+00:02:03,941 --> 00:02:10,032
+Step 7: Upload exam marks. Open Upload exam marks. First choose the Class section.
+
+8
+00:02:10,536 --> 00:02:16,019
+Step 8: Choose the exam. Choose the exam you are entering marks for.
+
+9
+00:02:16,526 --> 00:02:23,352
+Step 9: Choose the subject. Choose the subject. Then click Search to load each student's mark box.
+
+10
+00:02:23,855 --> 00:02:31,632
+Step 10: Draft or final. Save marks as Draft while you are still working. Submit as final when they are complete.
+
+11
+00:02:38,861 --> 00:02:47,339
+Step 11: View exam results. Open Exam result and choose the Exam and Class section to see each student's total, grade and position.

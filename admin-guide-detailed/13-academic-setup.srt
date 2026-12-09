@@ -1,0 +1,119 @@
+1
+00:00:18,320 --> 00:00:27,640
+Step 1: Open Mediums. Open Academic management, Academics, then Medium. A medium is the language of instruction, for example English. Classes belong to a medium.
+
+2
+00:00:28,144 --> 00:00:33,335
+Step 2: Name. Enter the name. This field is required.
+
+3
+00:00:33,839 --> 00:00:40,664
+Step 3: Button: Submit. Click Submit to apply what you entered. (Not clicked in this recording.)
+
+4
+00:00:41,178 --> 00:00:50,361
+Step 4: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+5
+00:00:55,541 --> 00:01:03,457
+Step 5: Open Sections. Open Academic management, Academics, then Section. Sections (arms) such as A and B split one class into groups.
+
+6
+00:01:03,968 --> 00:01:09,126
+Step 6: Name. Enter the name. This field is required.
+
+7
+00:01:09,636 --> 00:01:16,478
+Step 7: Button: Submit. Click Submit to apply what you entered. (Not clicked in this recording.)
+
+8
+00:01:16,981 --> 00:01:26,091
+Step 8: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+9
+00:01:33,031 --> 00:01:41,097
+Step 9: Open Subjects. Open Academic management, Academics, then Subject. Create each subject the school teaches, with its code and type.
+
+10
+00:01:41,602 --> 00:01:46,756
+Step 10: Name. Enter the name. This field is required.
+
+11
+00:01:47,267 --> 00:01:52,273
+Step 11: Type. Choose the type.
+
+12
+00:01:52,778 --> 00:01:57,784
+Step 12: Subject code. Choose the subject code.
+
+13
+00:01:58,287 --> 00:02:05,706
+Step 13: Button: Submit. Click Submit to apply what you entered. (Not clicked in this recording.)
+
+14
+00:02:06,216 --> 00:02:15,323
+Step 14: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+15
+00:02:24,362 --> 00:02:32,371
+Step 15: Open Terms. Open Academic management, Academics, then Term. Terms (semesters) divide the school year, for example First Term.
+
+16
+00:02:32,891 --> 00:02:38,064
+Step 16: Name. Enter the name. This field is required.
+
+17
+00:02:38,567 --> 00:02:43,976
+Step 17: Start date. Pick the start date. This field is required.
+
+18
+00:02:44,479 --> 00:02:49,794
+Step 18: End date. Pick the end date. This field is required.
+
+19
+00:02:50,299 --> 00:02:57,145
+Step 19: Button: Submit. Click Submit to apply what you entered. (Not clicked in this recording.)
+
+20
+00:02:57,652 --> 00:03:06,829
+Step 20: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+21
+00:03:11,968 --> 00:03:20,147
+Step 21: Open Streams. Open Academic management, Academics, then Stream. Streams such as Science, Arts and Commercial group senior classes.
+
+22
+00:03:20,650 --> 00:03:25,817
+Step 22: Name. Enter the name. This field is required.
+
+23
+00:03:26,327 --> 00:03:33,132
+Step 23: Button: Submit. Click Submit to apply what you entered. (Not clicked in this recording.)
+
+24
+00:03:33,634 --> 00:03:42,756
+Step 24: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+25
+00:03:52,040 --> 00:03:59,882
+Step 25: Open Shifts. Open Academic management, Academics, then Shift. Shifts, such as Morning, set the timing a class belongs to.
+
+26
+00:04:00,385 --> 00:04:05,549
+Step 26: Name. Enter the name. This field is required.
+
+27
+00:04:06,052 --> 00:04:11,394
+Step 27: Start time. Set the start time. This field is required.
+
+28
+00:04:11,897 --> 00:04:17,152
+Step 28: End time. Set the end time. This field is required.
+
+29
+00:04:17,661 --> 00:04:24,482
+Step 29: Button: Submit. Click Submit to apply what you entered. (Not clicked in this recording.)
+
+30
+00:04:24,985 --> 00:04:34,125
+Step 30: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)

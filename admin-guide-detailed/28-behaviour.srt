@@ -1,0 +1,23 @@
+1
+00:00:13,829 --> 00:00:21,788
+Step 1: Open Behaviour categories. Open Personnel management, Behaviour, then Behaviour categories. Group behaviour traits, for example Discipline.
+
+2
+00:00:22,301 --> 00:00:31,434
+Step 2: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+3
+00:00:35,647 --> 00:00:43,692
+Step 3: Open Behaviour traits. Open Personnel management, Behaviour, then Behaviour traits. Define the traits teachers rate, such as Punctuality.
+
+4
+00:00:44,206 --> 00:00:53,309
+Step 4: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+5
+00:00:57,139 --> 00:01:04,744
+Step 5: Open Behaviour rating scales. Open Personnel management, Behaviour, then Behaviour scales. Define the rating scale, for example 1 to 5.
+
+6
+00:01:05,247 --> 00:01:14,372
+Step 6: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)

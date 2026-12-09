@@ -1,0 +1,63 @@
+1
+00:00:17,813 --> 00:00:39,105
+Step 1: Open Assignment submissions. Tap the ☰ button at the top right to open the menu. Open Exam & performance, Assignment, then Assignment submission. See and mark the work students submitted.
+
+2
+00:00:39,621 --> 00:00:44,764
+Step 2: Class section. Choose the class section.
+
+3
+00:00:45,267 --> 00:00:50,406
+Step 3: Subject. Choose the subject.
+
+4
+00:00:50,911 --> 00:01:00,149
+Step 4: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+5
+00:01:06,513 --> 00:01:15,369
+Step 5: Open Diary categories. Open Communication & media, Student diary, then Diary category. Create categories for diary entries, such as Positive or Warning.
+
+6
+00:01:15,877 --> 00:01:21,154
+Step 6: Name. Enter the name. This field is required.
+
+7
+00:01:21,662 --> 00:01:28,619
+Step 7: Button: Submit. Click Submit to apply what you entered. (Not clicked in this recording.)
+
+8
+00:01:29,122 --> 00:01:38,357
+Step 8: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+9
+00:01:44,845 --> 00:01:52,664
+Step 9: Open Diaries. Open Communication & media, Student diary, then Manage diaries. Write a diary note for one or more students.
+
+10
+00:01:53,171 --> 00:01:58,688
+Step 10: Title. Enter a short title. This field is required.
+
+11
+00:01:59,191 --> 00:02:05,031
+Step 11: Diary category. Choose the diary category. This field is required.
+
+12
+00:02:05,534 --> 00:02:11,314
+Step 12: Class section. Choose the class section. This field is required.
+
+13
+00:02:11,821 --> 00:02:16,953
+Step 13: Subject. Choose the subject.
+
+14
+00:02:17,457 --> 00:02:22,611
+Step 14: Date. Pick the date.
+
+15
+00:02:23,118 --> 00:02:30,465
+Step 15: Button: Submit. Click Submit to apply what you entered. (Not clicked in this recording.)
+
+16
+00:02:30,968 --> 00:02:40,206
+Step 16: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)

@@ -1,0 +1,107 @@
+1
+00:00:19,299 --> 00:00:39,643
+Step 1: Open WhatsApp. Tap the ☰ button at the top right to open the menu. Open Settings, then WhatsApp. Connect WhatsApp so the portal can send messages to parents.
+
+2
+00:00:40,149 --> 00:00:46,060
+Step 2: Phone Number ID. Enter the phone number id. This field is required.
+
+3
+00:00:46,565 --> 00:00:52,787
+Step 3: Business Account ID. Fill in the business account id. This field is required.
+
+4
+00:00:53,309 --> 00:00:59,492
+Step 4: Tab: Setup. The Setup tab. Open it to see and change those settings.
+
+5
+00:01:00,006 --> 00:01:06,590
+Step 5: Tab: Send message. The Send message tab. Open it to see and change those settings.
+
+6
+00:01:07,094 --> 00:01:13,730
+Step 6: Tab: External Users. The External Users tab. Open it to see and change those settings.
+
+7
+00:01:14,236 --> 00:01:20,583
+Step 7: Tab: Scheduled. The Scheduled tab. Open it to see and change those settings.
+
+8
+00:01:21,097 --> 00:01:28,539
+Step 8: Button: Save Settings. Click Save Settings to apply what you entered. (Not clicked in this recording.)
+
+9
+00:01:29,069 --> 00:01:37,470
+Step 9: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+10
+00:01:42,839 --> 00:01:49,959
+Step 10: Open Email templates. Open Settings, then Email template. Edit the emails the portal sends, such as welcome emails.
+
+11
+00:01:50,482 --> 00:01:57,530
+Step 11: Template. Fill in the template. This field is required.
+
+12
+00:01:58,035 --> 00:02:06,329
+Step 12: Tab: Staff email template. The Staff email template tab. Open it to see and change those settings.
+
+13
+00:02:06,831 --> 00:02:13,810
+Step 13: Tab: Parent email template. The Parent email template tab. Open it to see and change those settings.
+
+14
+00:02:18,838 --> 00:02:25,311
+Step 14: Open Third-party APIs. Open Settings, then Third party APIs. Keys for outside services the school uses.
+
+15
+00:02:25,820 --> 00:02:30,968
+Step 15: ReCAPTCHA site key. Fill in the recaptcha site key.
+
+16
+00:02:31,488 --> 00:02:36,632
+Step 16: ReCAPTCHA secret key. Fill in the recaptcha secret key.
+
+17
+00:02:37,155 --> 00:02:44,121
+Step 17: Button: Submit. Click Submit to apply what you entered. (Not clicked in this recording.)
+
+18
+00:02:48,795 --> 00:02:55,458
+Step 18: Open Payment settings. Open Settings, then Payment settings. Choose and configure online payment gateways.
+
+19
+00:02:55,985 --> 00:03:01,577
+Step 19: Currency. Choose the currency. This field is required.
+
+20
+00:03:02,081 --> 00:03:08,172
+Step 20: Currency symbol. Fill in the currency symbol. This field is required.
+
+21
+00:03:08,688 --> 00:03:14,165
+Step 21: Status. Choose the status. This field is required.
+
+22
+00:03:14,679 --> 00:03:20,997
+Step 22: Stripe publishable key. Fill in the stripe publishable key. This field is required.
+
+23
+00:03:21,503 --> 00:03:27,727
+Step 23: Tab: Stripe. The Stripe tab. Open it to see and change those settings.
+
+24
+00:03:28,239 --> 00:03:34,566
+Step 24: Tab: Razorpay. The Razorpay tab. Open it to see and change those settings.
+
+25
+00:03:35,081 --> 00:03:41,412
+Step 25: Tab: Paystack. The Paystack tab. Open it to see and change those settings.
+
+26
+00:03:41,923 --> 00:03:48,397
+Step 26: Tab: Flutterwave. The Flutterwave tab. Open it to see and change those settings.
+
+27
+00:03:48,913 --> 00:03:55,992
+Step 27: Button: Submit. Click Submit to apply what you entered. (Not clicked in this recording.)

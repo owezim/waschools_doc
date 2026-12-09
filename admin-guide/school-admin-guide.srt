@@ -1,0 +1,115 @@
+1
+00:00:05,590 --> 00:00:11,882
+Task 1, step 1: Open the login page. Go to your school website and click Login. The School Code is already filled in.
+
+2
+00:00:12,493 --> 00:00:18,947
+Task 1, step 2: Enter your email and password. Type your email and password. Leave the School Code unchanged, then click Sign in.
+
+3
+00:00:19,550 --> 00:00:28,907
+Task 1, step 3: The dashboard. After signing in you land on the Dashboard. The left menu lists every area you can manage.
+
+4
+00:00:34,461 --> 00:00:39,402
+Task 2, step 1: Open Students admission. In the left menu open Students, then Students admission.
+
+5
+00:00:40,005 --> 00:00:48,637
+Task 2, step 2: Fill in the admission details. Enter the GR number, choose the Class section, Session year and Admission date, then the student's first and last name.
+
+6
+00:00:49,240 --> 00:00:58,674
+Task 2, step 3: Add the guardian and save. Scroll down to add the guardian's details. Click Submit at the bottom to save the new student (not clicked in this recording).
+
+7
+00:01:05,041 --> 00:01:11,344
+Task 3, step 1: Open Student details. Open Students, then Student details. Choose a Class section to list its students.
+
+8
+00:01:11,947 --> 00:01:23,432
+Task 3, step 2: Choose a class. Pick a Class section from the dropdown. The list loads below with each student's details and actions (blurred here for privacy).
+
+9
+00:01:32,896 --> 00:01:40,320
+Task 4, step 1: Open Promote students. Open Students, then Promote students. The progress cards show how many students are already promoted.
+
+10
+00:01:40,926 --> 00:01:50,290
+Task 4, step 2: Choose the current session and class. Under "From current session" choose the Session year and the Class section being promoted.
+
+11
+00:01:50,892 --> 00:02:03,585
+Task 4, step 3: Choose the target class and tick students. The Target session fills in by itself. Choose the Target class, tick the students, set Pass or Fail and Continue or Leave, then click Save changes (not clicked here).
+
+12
+00:02:10,857 --> 00:02:14,748
+Task 5, step 1: Open Attendance. Open Attendance, then Add attendance.
+
+13
+00:02:15,352 --> 00:02:27,015
+Task 5, step 2: Choose the class and date. Select the Class section (and the date). The class register loads so you can mark each student Present or Absent, then click Submit.
+
+14
+00:02:33,567 --> 00:02:37,952
+Task 6, step 1: Open Create timetable. Open Academic calendar, then Create timetable.
+
+15
+00:02:38,558 --> 00:02:48,972
+Task 6, step 2: Set the school day. Enter the Starting time, Ending time and Timeslot duration, then click Generate to build the daily time slots to which you assign subjects and teachers.
+
+16
+00:02:57,734 --> 00:03:06,724
+Task 7, step 1: Manage exams. Open Exam & performance, then Manage exam. Add an exam by entering its name, classes and term; existing exams are listed below.
+
+17
+00:03:19,200 --> 00:03:27,066
+Task 7, step 2: Upload exam marks. Open Upload exam marks. Choose the Class section, Exam and Subject, then enter each student's marks and save.
+
+18
+00:03:31,593 --> 00:03:37,684
+Task 7, step 3: View exam results. Open Exam result. Choose the Exam and Class section to see published results.
+
+19
+00:03:48,449 --> 00:03:52,828
+Task 8, step 1: Open Announcement. Open Communication & media, then Announcement.
+
+20
+00:03:53,431 --> 00:04:02,917
+Task 8, step 2: Write and target it. Enter a Title and Description, attach files or links if needed, choose the Class sections to notify and click Submit (not clicked here).
+
+21
+00:04:09,516 --> 00:04:16,702
+Task 9, step 1: Create fee types. Open Institutional finance, then Fees type. Add each kind of fee, for example tuition or uniform.
+
+22
+00:04:21,894 --> 00:04:28,288
+Task 9, step 2: Set up fees for classes. Open Manage fee. Choose the fee type, classes, due date and charges, then save.
+
+23
+00:04:32,682 --> 00:04:39,910
+Task 9, step 3: Record and review payments. Open Student fees. Filter by Fees, Class section and Status to review who has paid or still owes.
+
+24
+00:04:47,499 --> 00:04:55,564
+Task 10, step 1: Add a teacher. Open Personnel management, then Manage teacher. Enter email, name, gender, mobile and date of birth, and save.
+
+25
+00:04:59,844 --> 00:05:05,590
+Task 10, step 2: Add a staff member. Open Staff. Choose a Role, enter their details and salary, and save.
+
+26
+00:05:12,263 --> 00:05:18,629
+Task 11, step 1: Open Student reports. Open Reports, then Student reports. Choose a Class section to generate the report.
+
+27
+00:05:19,232 --> 00:05:27,468
+Task 11, step 2: Choose a class. Select the Class section and the report loads with options to export.
+
+28
+00:05:36,204 --> 00:05:43,237
+Task 12, step 1: Manage session years. Open Settings, then Session year. Enter the name, start date and end date of each school year.
+
+29
+00:05:53,865 --> 00:06:02,139
+Task 12, step 2: General settings. Open General settings to update the school name, contact details, logo and other basics, then click Save Settings.

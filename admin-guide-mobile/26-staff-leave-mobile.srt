@@ -1,0 +1,55 @@
+1
+00:00:16,324 --> 00:00:36,636
+Step 1: Open Leave requests. Tap the ☰ button at the top right to open the menu. Open Personnel management, Staff leave, then Leave. Review, approve or reject leave requested by staff.
+
+2
+00:00:37,156 --> 00:00:42,319
+Step 2: Filter. Choose the filter.
+
+3
+00:00:42,833 --> 00:00:47,970
+Step 3: Month. Choose the month.
+
+4
+00:00:48,485 --> 00:00:53,625
+Step 4: Staff. Choose the staff.
+
+5
+00:00:54,134 --> 00:01:01,373
+Step 5: Button: Create leave. Click Create leave to apply what you entered. (Not clicked in this recording.)
+
+6
+00:01:01,876 --> 00:01:11,108
+Step 6: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+7
+00:01:18,350 --> 00:01:25,798
+Step 7: Open Leave report. Open Personnel management, Staff leave, then Leave report. See how much leave each person has taken.
+
+8
+00:01:26,324 --> 00:01:32,927
+Step 8: Staff. Choose the staff.
+
+9
+00:01:33,430 --> 00:01:42,776
+Step 9: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+10
+00:01:48,339 --> 00:01:55,300
+Step 10: Open Leave settings. Open Settings, then Leave settings. Set how many days of each leave type staff are allowed.
+
+11
+00:01:55,803 --> 00:02:02,539
+Step 11: Total leaves per month. Enter the number for total leaves per month. This field is required.
+
+12
+00:02:03,049 --> 00:02:08,787
+Step 12: Holiday days. Choose the holiday days. This field is required.
+
+13
+00:02:09,307 --> 00:02:16,325
+Step 13: Button: Submit. Click Submit to apply what you entered. (Not clicked in this recording.)
+
+14
+00:02:16,840 --> 00:02:26,176
+Step 14: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)

@@ -1,0 +1,43 @@
+1
+00:00:17,731 --> 00:00:39,460
+Step 1: Open Manage teacher. Tap the ☰ button at the top right to open the menu. Open Personnel management, then Manage teacher.
+
+2
+00:00:39,984 --> 00:00:45,852
+Step 2: Email. Enter the teacher's email. They use it to log in.
+
+3
+00:00:46,368 --> 00:00:52,236
+Step 3: First name. Enter the first name. (Sample, not saved.)
+
+4
+00:00:52,740 --> 00:00:58,295
+Step 4: Last name. Enter the last name.
+
+5
+00:00:58,805 --> 00:01:03,937
+Step 5: Gender. Choose Male or Female.
+
+6
+00:01:04,440 --> 00:01:10,372
+Step 6: Mobile. Choose the country code and enter the mobile number.
+
+7
+00:01:10,876 --> 00:01:16,007
+Step 7: Date of birth. Pick the date of birth.
+
+8
+00:01:16,511 --> 00:01:21,694
+Step 8: Photo. Optionally upload a passport photo.
+
+9
+00:01:22,217 --> 00:01:30,035
+Step 9: Allowances and deductions. For payroll, add allowances and deductions with Add new allowances and Add new deduction.
+
+10
+00:01:36,778 --> 00:01:44,561
+Step 10: Add other staff. Open Staff for non-teaching staff such as drivers or bursars. Start by choosing the Role.
+
+11
+00:01:45,067 --> 00:01:52,139
+Step 11: Salary. Enter the monthly salary and the other details, then click Submit to save.

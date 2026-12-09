@@ -1,0 +1,31 @@
+1
+00:00:19,828 --> 00:00:41,225
+Step 1: Open Teacher timetable. Tap the ☰ button at the top right to open the menu. Open Academic calendar, Timetable, then Teacher timetable. See the weekly timetable of any teacher.
+
+2
+00:00:41,758 --> 00:00:51,062
+Step 2: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+3
+00:00:58,974 --> 00:01:07,349
+Step 3: Open Online classes. Open Academic calendar, Timetable, then Online class. Schedule an online class and share the meeting link with students.
+
+4
+00:01:07,862 --> 00:01:13,744
+Step 4: Subject & Class. Choose the subject & class. This field is required.
+
+5
+00:01:14,247 --> 00:01:20,022
+Step 5: Meeting Link. Fill in the meeting link. This field is required.
+
+6
+00:01:20,526 --> 00:01:25,689
+Step 6: Note. Optionally add a note.
+
+7
+00:01:26,193 --> 00:01:33,366
+Step 7: Button: Submit. Click Submit to apply what you entered. (Not clicked in this recording.)
+
+8
+00:01:33,869 --> 00:01:43,097
+Step 8: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)

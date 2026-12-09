@@ -1,0 +1,63 @@
+1
+00:00:18,421 --> 00:00:41,493
+Step 1: Open View attendance. Tap the ☰ button at the top right to open the menu. Open Academic calendar, Attendance, then View attendance. Look up the attendance taken for a class on a date.
+
+2
+00:00:42,037 --> 00:00:50,869
+Step 2: Class section. Choose the class section.
+
+3
+00:00:51,389 --> 00:00:56,536
+Step 3: Date. Pick the date.
+
+4
+00:00:57,040 --> 00:01:02,172
+Step 4: Status. Choose the status.
+
+5
+00:01:02,677 --> 00:01:11,920
+Step 5: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+6
+00:01:17,103 --> 00:01:24,886
+Step 6: Open Month-wise attendance. Open Academic calendar, Attendance, then Month wise. See a class's attendance for a whole month at a glance.
+
+7
+00:01:25,391 --> 00:01:34,735
+Step 7: Class section. Choose the class section. This field is required.
+
+8
+00:01:35,244 --> 00:01:40,679
+Step 8: Month. Choose the month. This field is required.
+
+9
+00:01:41,183 --> 00:01:50,461
+Step 9: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+10
+00:01:58,916 --> 00:02:06,653
+Step 10: Open Holidays. Open Academic calendar, then Holiday. Add public and school holidays so they are excluded from attendance.
+
+11
+00:02:07,159 --> 00:02:12,385
+Step 11: Date. Pick the date. This field is required.
+
+12
+00:02:12,888 --> 00:02:18,412
+Step 12: Title. Enter a short title. This field is required.
+
+13
+00:02:18,923 --> 00:02:24,069
+Step 13: Description. Optionally add a description.
+
+14
+00:02:24,574 --> 00:02:29,704
+Step 14: Month. Choose the month.
+
+15
+00:02:30,208 --> 00:02:37,137
+Step 15: Button: Submit. Click Submit to apply what you entered. (Not clicked in this recording.)
+
+16
+00:02:37,640 --> 00:02:46,885
+Step 16: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)

@@ -1,0 +1,119 @@
+1
+00:00:19,857 --> 00:00:42,250
+Step 1: Open Mediums. Tap the ☰ button at the top right to open the menu. Open Academic management, Academics, then Medium. A medium is the language of instruction, for example English. Classes belong to a medium.
+
+2
+00:00:42,773 --> 00:00:48,051
+Step 2: Name. Enter the name. This field is required.
+
+3
+00:00:48,556 --> 00:00:55,497
+Step 3: Button: Submit. Click Submit to apply what you entered. (Not clicked in this recording.)
+
+4
+00:00:56,001 --> 00:01:05,225
+Step 4: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+5
+00:01:10,351 --> 00:01:18,305
+Step 5: Open Sections. Open Academic management, Academics, then Section. Sections (arms) such as A and B split one class into groups.
+
+6
+00:01:18,808 --> 00:01:24,076
+Step 6: Name. Enter the name. This field is required.
+
+7
+00:01:24,580 --> 00:01:31,572
+Step 7: Button: Submit. Click Submit to apply what you entered. (Not clicked in this recording.)
+
+8
+00:01:32,077 --> 00:01:41,336
+Step 8: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+9
+00:01:50,085 --> 00:01:58,181
+Step 9: Open Subjects. Open Academic management, Academics, then Subject. Create each subject the school teaches, with its code and type.
+
+10
+00:01:58,686 --> 00:02:04,006
+Step 10: Name. Enter the name. This field is required.
+
+11
+00:02:04,519 --> 00:02:09,651
+Step 11: Type. Choose the type.
+
+12
+00:02:10,159 --> 00:02:15,454
+Step 12: Subject code. Choose the subject code.
+
+13
+00:02:15,958 --> 00:02:23,843
+Step 13: Button: Submit. Click Submit to apply what you entered. (Not clicked in this recording.)
+
+14
+00:02:24,346 --> 00:02:33,598
+Step 14: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+15
+00:02:41,553 --> 00:02:49,622
+Step 15: Open Terms. Open Academic management, Academics, then Term. Terms (semesters) divide the school year, for example First Term.
+
+16
+00:02:50,124 --> 00:02:55,435
+Step 16: Name. Enter the name. This field is required.
+
+17
+00:02:55,943 --> 00:03:01,471
+Step 17: Start date. Pick the start date. This field is required.
+
+18
+00:03:01,975 --> 00:03:07,454
+Step 18: End date. Pick the end date. This field is required.
+
+19
+00:03:07,959 --> 00:03:14,913
+Step 19: Button: Submit. Click Submit to apply what you entered. (Not clicked in this recording.)
+
+20
+00:03:15,417 --> 00:03:24,745
+Step 20: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+21
+00:03:29,957 --> 00:03:38,222
+Step 21: Open Streams. Open Academic management, Academics, then Stream. Streams such as Science, Arts and Commercial group senior classes.
+
+22
+00:03:38,737 --> 00:03:44,081
+Step 22: Name. Enter the name. This field is required.
+
+23
+00:03:44,586 --> 00:03:51,580
+Step 23: Button: Submit. Click Submit to apply what you entered. (Not clicked in this recording.)
+
+24
+00:03:52,087 --> 00:04:01,344
+Step 24: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+25
+00:04:07,754 --> 00:04:15,627
+Step 25: Open Shifts. Open Academic management, Academics, then Shift. Shifts, such as Morning, set the timing a class belongs to.
+
+26
+00:04:16,132 --> 00:04:21,536
+Step 26: Name. Enter the name. This field is required.
+
+27
+00:04:22,042 --> 00:04:27,579
+Step 27: Start time. Set the start time. This field is required.
+
+28
+00:04:28,081 --> 00:04:33,469
+Step 28: End time. Set the end time. This field is required.
+
+29
+00:04:33,974 --> 00:04:40,929
+Step 29: Button: Submit. Click Submit to apply what you entered. (Not clicked in this recording.)
+
+30
+00:04:41,436 --> 00:04:50,686
+Step 30: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)

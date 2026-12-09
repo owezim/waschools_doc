@@ -1,0 +1,47 @@
+1
+00:00:14,628 --> 00:00:22,039
+Step 1: Open Optional fees. Open Institutional finance, Fees, then Optional fee. Fees a parent may choose, such as a school trip.
+
+2
+00:00:22,550 --> 00:00:28,213
+Step 2: Class section. Choose the class section. This field is required.
+
+3
+00:00:28,716 --> 00:00:34,375
+Step 3: Optional fees. Choose the optional fees. This field is required.
+
+4
+00:00:34,879 --> 00:00:43,982
+Step 4: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+5
+00:00:49,040 --> 00:00:57,051
+Step 5: Open Fees transaction logs. Open Institutional finance, Fees, then Fees transaction logs. Every fee payment recorded, with method and status.
+
+6
+00:00:57,556 --> 00:01:02,580
+Step 6: Payment Status. Choose the status.
+
+7
+00:01:03,084 --> 00:01:08,085
+Step 7: Payment Method. Choose the payment method.
+
+8
+00:01:08,591 --> 00:01:13,604
+Step 8: Month. Choose the month.
+
+9
+00:01:14,114 --> 00:01:23,220
+Step 9: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+10
+00:01:29,312 --> 00:01:38,525
+Step 10: Open Payment reconciliation. Open Institutional finance, Fees, then Payment reconciliation. Match online payments with the bank to catch missing or duplicate records.
+
+11
+00:01:39,036 --> 00:01:44,060
+Step 11: Status. Choose the status.
+
+12
+00:01:44,563 --> 00:01:53,698
+Step 12: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)

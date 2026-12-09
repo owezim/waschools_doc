@@ -1,0 +1,47 @@
+1
+00:00:16,453 --> 00:00:40,810
+Step 1: Open Report card remarks. Tap the ☰ button at the top right to open the menu. Open Exam & performance, then Report card remarks. Write the teacher and principal comments printed on each report card.
+
+2
+00:00:41,332 --> 00:00:50,066
+Step 2: Term. Choose the term.
+
+3
+00:00:50,572 --> 00:00:55,726
+Step 3: Class. Choose the class.
+
+4
+00:01:01,243 --> 00:01:10,240
+Step 4: Open Report card settings. Open Exam & performance, then Report card settings. Choose what appears on the report card: grading, positions, attendance and more.
+
+5
+00:01:10,750 --> 00:01:15,880
+Step 5: First Term - 2026/2027. Choose the term.
+
+6
+00:01:16,383 --> 00:01:21,588
+Step 6: Second Term - 2026/2027. Choose the term.
+
+7
+00:01:22,092 --> 00:01:27,249
+Step 7: Third Term - 2026/2027. Choose the term.
+
+8
+00:01:27,751 --> 00:01:32,884
+Step 8: First Term - 2025/2026. Choose the term.
+
+9
+00:01:33,411 --> 00:01:38,544
+Step 9: Second Term - 2025/2026. Choose the term.
+
+10
+00:01:39,047 --> 00:01:46,742
+Step 10: Button: Save settings. Click Save settings to apply what you entered. (Not clicked in this recording.)
+
+11
+00:01:50,562 --> 00:01:57,860
+Step 11: Open Report card templates. Open Exam & performance, then Report card templates. Choose and customise the report card design.
+
+12
+00:01:58,369 --> 00:02:07,646
+Step 12: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)

@@ -1,0 +1,35 @@
+1
+00:00:07,126 --> 00:00:14,359
+Step 1: Open the login page. Go to your school website and click Login in the top menu, or open the /login address directly.
+
+2
+00:00:14,872 --> 00:00:24,313
+Step 2: Enter your email address. Type the email address your school registered for you. (Blurred in this recording for privacy.)
+
+3
+00:00:24,820 --> 00:00:34,527
+Step 3: Enter your password. Type your password. It shows as dots. If you forget it, use the "Forgot password?" link below the form.
+
+4
+00:00:35,031 --> 00:00:42,133
+Step 4: School code. The School Code is already filled in for your school. Leave it unchanged.
+
+5
+00:00:42,639 --> 00:01:07,530
+Step 5: Click Sign in. Click the Sign in button. If the details are right you are taken to the Dashboard. A School Progress pop-up may appear: tap the × to close it.
+
+6
+00:01:08,039 --> 00:01:16,521
+Step 6: The dashboard. After signing in you land on the Dashboard, which summarises your school: students, teachers, classes and recent activity.
+
+7
+00:01:18,422 --> 00:01:44,584
+Step 7: Open the menu. Tap the ☰ button at the top right to open the menu. It lists everything you manage: Academic management, Academic calendar, Exam & performance, Communication & media, Personnel management, Institutional finance, Reports and Settings.
+
+8
+00:01:46,500 --> 00:02:11,651
+Step 8: Search the menu. Use the Search menu box at the top of the menu to jump to any screen, for example type "attendance".
+
+9
+00:02:12,168 --> 00:02:20,754
+Step 9: Your profile menu. Tap your profile picture to change your password, switch language or sign out.

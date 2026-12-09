@@ -1,0 +1,79 @@
+1
+00:00:14,874 --> 00:00:21,422
+Step 1: Open Certificate templates. Open Certificate & ID card, then Certificate template. Design a certificate layout.
+
+2
+00:00:21,927 --> 00:00:31,055
+Step 2: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+3
+00:00:38,163 --> 00:00:45,819
+Step 3: Open Assign certificates. Open Certificate & ID card, then Certificate assign. Choose which students or staff receive a certificate.
+
+4
+00:00:46,324 --> 00:00:52,347
+Step 4: Certificate template. Choose the certificate template. This field is required.
+
+5
+00:00:52,862 --> 00:00:57,876
+Step 5: Class section. Choose the class section.
+
+6
+00:00:58,384 --> 00:01:03,387
+Step 6: Exam (Optional). Choose the exam (optional).
+
+7
+00:01:03,890 --> 00:01:08,887
+Step 7: Issue date. Pick the issue date.
+
+8
+00:01:09,391 --> 00:01:18,511
+Step 8: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+9
+00:01:23,172 --> 00:01:30,237
+Step 9: Open ID card settings. Open Certificate & ID card, then ID card settings. Set the ID card design and what it shows.
+
+10
+00:01:30,770 --> 00:01:35,844
+Step 10: Header colour. Fill in the header colour.
+
+11
+00:01:36,355 --> 00:01:41,404
+Step 11: Footer colour. Fill in the footer colour.
+
+12
+00:01:41,907 --> 00:01:47,078
+Step 12: Header footer text colour. Fill in the header footer text colour.
+
+13
+00:01:47,581 --> 00:01:52,708
+Step 13: Primary text. Fill in the primary text.
+
+14
+00:01:53,236 --> 00:02:00,115
+Step 14: Button: Save. Click Save to apply what you entered. (Not clicked in this recording.)
+
+15
+00:02:05,432 --> 00:02:12,127
+Step 15: Open Student ID cards. Open Certificate & ID card, then Student ID card. Generate and print student ID cards.
+
+16
+00:02:12,630 --> 00:02:21,747
+Step 16: Class section. Choose the class section. This field is required.
+
+17
+00:02:22,263 --> 00:02:29,182
+Step 17: Button: Generate. Click Generate to apply what you entered. (Not clicked in this recording.)
+
+18
+00:02:29,684 --> 00:02:38,830
+Step 18: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+19
+00:02:43,898 --> 00:02:50,428
+Step 19: Open Staff ID cards. Open Certificate & ID card, then Staff ID card. Generate and print staff ID cards.
+
+20
+00:02:50,935 --> 00:03:00,085
+Step 20: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)

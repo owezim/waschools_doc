@@ -1,0 +1,83 @@
+1
+00:00:20,555 --> 00:00:28,493
+Step 1: Open Online exams. Open Exam & performance, Online exam, then Manage online exam. Create a timed exam that students take online.
+
+2
+00:00:29,006 --> 00:00:34,266
+Step 2: Class. Choose the class. This field is required.
+
+3
+00:00:34,770 --> 00:00:40,445
+Step 3: Class section. Choose the class section. This field is required.
+
+4
+00:00:40,965 --> 00:00:46,374
+Step 4: Subject. Choose the subject. This field is required.
+
+5
+00:00:46,878 --> 00:00:52,327
+Step 5: Title. Enter a short title. This field is required.
+
+6
+00:00:52,838 --> 00:00:58,766
+Step 6: Exam key. Enter the number for exam key. This field is required.
+
+7
+00:00:59,287 --> 00:01:06,365
+Step 7: Button: Submit. Click Submit to apply what you entered. (Not clicked in this recording.)
+
+8
+00:01:06,872 --> 00:01:15,980
+Step 8: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+9
+00:01:22,647 --> 00:01:31,112
+Step 9: Open Online exam questions. Open Exam & performance, Online exam, then Manage questions. Add multiple-choice and other questions to the question bank.
+
+10
+00:01:31,616 --> 00:01:36,882
+Step 10: Class. Choose the class. This field is required.
+
+11
+00:01:37,385 --> 00:01:42,758
+Step 11: Subject. Choose the subject. This field is required.
+
+12
+00:01:43,261 --> 00:01:48,625
+Step 12: Question. Write the question. This field is required.
+
+13
+00:01:49,132 --> 00:01:54,442
+Step 13: Answer. Choose the answer. This field is required.
+
+14
+00:01:54,946 --> 00:01:59,953
+Step 14: Image. Upload the image.
+
+15
+00:02:00,455 --> 00:02:07,594
+Step 15: Button: Submit. Click Submit to apply what you entered. (Not clicked in this recording.)
+
+16
+00:02:08,097 --> 00:02:17,239
+Step 16: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+17
+00:02:21,116 --> 00:02:29,095
+Step 17: Open Add bulk questions. Open Exam & performance, Online exam, then Add bulk questions. Upload many questions at once from a spreadsheet.
+
+18
+00:02:29,599 --> 00:02:34,862
+Step 18: Class. Choose the class. This field is required.
+
+19
+00:02:35,365 --> 00:02:40,736
+Step 19: Subject. Choose the subject. This field is required.
+
+20
+00:02:41,240 --> 00:02:46,793
+Step 20: File upload. Upload the file upload. This field is required.
+
+21
+00:02:47,296 --> 00:02:54,176
+Step 21: Button: Submit. Click Submit to apply what you entered. (Not clicked in this recording.)

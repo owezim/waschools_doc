@@ -1,0 +1,43 @@
+1
+00:00:16,611 --> 00:00:21,416
+Step 1: Open Fees type. Open Institutional finance, Fees, then Fees type.
+
+2
+00:00:21,922 --> 00:00:29,987
+Step 2: Fee type name. Name each kind of fee, for example Tuition, Uniform or Exam fee. (Sample, not saved.)
+
+3
+00:00:30,494 --> 00:00:35,501
+Step 3: Description. Optionally describe the fee.
+
+4
+00:00:44,184 --> 00:00:51,606
+Step 4: Open Manage fee. Open Manage fee to charge fees to classes. Start with a Prefix name for the invoice.
+
+5
+00:00:52,112 --> 00:00:57,132
+Step 5: Classes. Choose which classes pay this fee.
+
+6
+00:00:57,635 --> 00:01:04,210
+Step 6: Add the fee items. Click Add new data, then choose each Fee type and enter the amount.
+
+7
+00:01:04,717 --> 00:01:11,198
+Step 7: Whole session or per term. Choose whether the fee covers the whole session or a single term.
+
+8
+00:01:11,707 --> 00:01:16,823
+Step 8: Due date. Pick the date the fee must be paid by.
+
+9
+00:01:17,327 --> 00:01:23,584
+Step 9: Late charges. Optionally set a late fee, as a percentage or a fixed amount.
+
+10
+00:01:24,090 --> 00:01:29,305
+Step 10: Installments. Enable this to let parents pay in parts.
+
+11
+00:01:35,264 --> 00:01:44,498
+Step 11: Review payments. Open Student fees. Filter by Fees, Class section and Status to see who has paid or still owes, and to record a payment.

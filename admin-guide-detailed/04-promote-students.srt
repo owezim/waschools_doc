@@ -1,0 +1,35 @@
+1
+00:00:21,175 --> 00:00:26,444
+Step 1: Open Promote students. Open Academic management, Students, then Promote students.
+
+2
+00:00:26,949 --> 00:00:36,340
+Step 2: Progress cards. The two cards show how many students in the selected class, and in the whole school, are already promoted or still pending.
+
+3
+00:00:36,850 --> 00:00:45,391
+Step 3: From: session year. Under "From current session" choose the session the students are in now.
+
+4
+00:00:45,894 --> 00:00:56,481
+Step 4: From: class section. Choose the class being promoted, for example JSS 1 - A. The student list loads.
+
+5
+00:00:56,989 --> 00:01:05,106
+Step 5: Final standard. Tick "Final standard" only for the school's last class, so students graduate instead of moving up.
+
+6
+00:01:05,609 --> 00:01:13,355
+Step 6: Target session. The Target session fills in automatically with the next school year and cannot be changed.
+
+7
+00:01:13,863 --> 00:01:22,201
+Step 7: Target class. Choose the class they move into, for example JSS 2 - A.
+
+8
+00:01:22,708 --> 00:01:32,096
+Step 8: Mark each student. For each student set the result, Pass or Fail, and the action, Continue or Leave. Tick the students you want to promote. (Blurred here.)
+
+9
+00:01:32,611 --> 00:01:43,128
+Step 9: Save changes. Click Save changes to promote the ticked students. Their Current state changes to Promoted. (Not clicked: every student here is already promoted.)

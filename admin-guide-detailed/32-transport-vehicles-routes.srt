@@ -1,0 +1,111 @@
+1
+00:00:15,558 --> 00:00:22,735
+Step 1: Open Vehicles. Open Transportation module, then Vehicles. Register each bus with its plate number and capacity.
+
+2
+00:00:23,247 --> 00:00:28,420
+Step 2: Name. Enter the name. This field is required.
+
+3
+00:00:28,926 --> 00:00:34,705
+Step 3: Vehicle number. Fill in the vehicle number. This field is required.
+
+4
+00:00:35,212 --> 00:00:41,527
+Step 4: Vehicle capacity. Enter the number for vehicle capacity. This field is required.
+
+5
+00:00:42,039 --> 00:00:47,364
+Step 5: Status. Choose the status. This field is required.
+
+6
+00:00:47,868 --> 00:00:54,740
+Step 6: Button: Submit. Click Submit to apply what you entered. (Not clicked in this recording.)
+
+7
+00:00:55,243 --> 00:01:04,344
+Step 7: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+8
+00:01:09,231 --> 00:01:16,543
+Step 8: Open Pickup points. Open Transportation module, then Pickup points. Stops where students are picked up and dropped off.
+
+9
+00:01:17,052 --> 00:01:22,244
+Step 9: Name. Enter the name. This field is required.
+
+10
+00:01:22,750 --> 00:01:27,771
+Step 10: Status. Choose the status.
+
+11
+00:01:28,279 --> 00:01:33,337
+Step 11: Latitude. Fill in the latitude.
+
+12
+00:01:33,839 --> 00:01:38,857
+Step 12: Longitude. Fill in the longitude.
+
+13
+00:01:39,378 --> 00:01:46,204
+Step 13: Button: Submit. Click Submit to apply what you entered. (Not clicked in this recording.)
+
+14
+00:01:46,709 --> 00:01:55,826
+Step 14: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+15
+00:02:00,221 --> 00:02:06,456
+Step 15: Open Routes. Open Transportation module, then Routes. Create routes made of pickup points.
+
+16
+00:02:06,966 --> 00:02:12,134
+Step 16: Name. Enter the name. This field is required.
+
+17
+00:02:12,643 --> 00:02:17,694
+Step 17: Distance (km). Enter the number for distance (km).
+
+18
+00:02:18,199 --> 00:02:23,225
+Step 18: Shift. Choose the shift.
+
+19
+00:02:23,729 --> 00:02:28,773
+Step 19: Status. Choose the status.
+
+20
+00:02:29,284 --> 00:02:36,131
+Step 20: Button: Submit. Click Submit to apply what you entered. (Not clicked in this recording.)
+
+21
+00:02:36,639 --> 00:02:45,781
+Step 21: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+22
+00:02:51,035 --> 00:02:58,297
+Step 22: Open Drivers and helpers. Open Transportation module, then Driver/helper. Register drivers and helpers who staff the buses.
+
+23
+00:02:58,800 --> 00:03:04,087
+Step 23: Roles. Choose the roles. This field is required.
+
+24
+00:03:04,602 --> 00:03:10,089
+Step 24: First name. Enter the first name. This field is required.
+
+25
+00:03:10,598 --> 00:03:16,000
+Step 25: Last name. Enter the last name. This field is required.
+
+26
+00:03:16,503 --> 00:03:21,780
+Step 26: Mobile. Enter the mobile. This field is required.
+
+27
+00:03:22,287 --> 00:03:29,532
+Step 27: Button: Submit. Click Submit to apply what you entered. (Not clicked in this recording.)
+
+28
+00:03:30,035 --> 00:03:39,158
+Step 28: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)

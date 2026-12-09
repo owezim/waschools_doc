@@ -1,0 +1,47 @@
+1
+00:00:18,424 --> 00:00:36,478
+Step 1: Open Session year. Tap the ☰ button at the top right to open the menu. Open Settings, System settings, then Session year.
+
+2
+00:00:36,992 --> 00:00:44,118
+Step 2: Name. Name the school year, for example 2027/2028. (Sample, not saved.)
+
+3
+00:00:44,621 --> 00:00:49,903
+Step 3: Start date. Pick the first day of the school year.
+
+4
+00:00:50,408 --> 00:00:55,557
+Step 4: End date. Pick the last day.
+
+5
+00:00:56,061 --> 00:01:02,308
+Step 5: Migrate data. Optionally copy classes and settings from an earlier year.
+
+6
+00:01:09,926 --> 00:01:16,509
+Step 6: Open General settings. Open Settings, then General settings. Start with the School name.
+
+7
+00:01:17,012 --> 00:01:22,161
+Step 7: Tagline. Enter the school's motto.
+
+8
+00:01:22,665 --> 00:01:28,490
+Step 8: Email and phone. Enter the official email address and phone number.
+
+9
+00:01:28,994 --> 00:01:34,129
+Step 9: Address. Enter the school's address.
+
+10
+00:01:34,633 --> 00:01:43,668
+Step 10: Branding tab. Open the Branding tab to change the logo and colours.
+
+11
+00:01:44,171 --> 00:01:54,340
+Step 11: Regional tab. The Regional tab sets time zone, date format and currency.
+
+12
+00:01:54,845 --> 00:02:04,805
+Step 12: Save settings. Click Save Settings to keep your changes, or Reset changes to undo them. (Not clicked in this recording.)

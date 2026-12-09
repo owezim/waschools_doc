@@ -1,0 +1,75 @@
+1
+00:00:16,057 --> 00:00:22,780
+Step 1: Open Database backup. Open Settings, then Database backup. Create and download a backup of the school data.
+
+2
+00:00:23,284 --> 00:00:28,735
+Step 2: ZIP file. Upload the zip file. This field is required.
+
+3
+00:00:29,245 --> 00:00:36,518
+Step 3: Button: Generate backup. Click Generate backup to apply what you entered. (Not clicked in this recording.)
+
+4
+00:00:37,045 --> 00:00:46,169
+Step 4: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+5
+00:00:51,625 --> 00:00:57,763
+Step 5: Open Support. Open Support at the bottom of the menu. Contact the platform support team.
+
+6
+00:01:03,770 --> 00:01:10,081
+Step 6: Open Quick setup. Open Settings, then Quick setup. Set up classes, subjects and exams in one go.
+
+7
+00:01:10,598 --> 00:01:16,632
+Step 7: Academic session starts in (year). Enter the number for academic session starts in (year).
+
+8
+00:01:17,142 --> 00:01:26,260
+Step 8: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+9
+00:01:30,264 --> 00:01:37,762
+Step 9: Open Your profile. Open Profile menu (your picture at the top right), then Profile. Edit your own name, email and photo.
+
+10
+00:01:38,280 --> 00:01:43,822
+Step 10: First name. Enter the first name. This field is required.
+
+11
+00:01:44,328 --> 00:01:49,769
+Step 11: Last name. Enter the last name. This field is required.
+
+12
+00:01:50,273 --> 00:01:55,317
+Step 12: Mobile. Enter the mobile.
+
+13
+00:01:55,861 --> 00:02:00,889
+Step 13: Image. Upload the image.
+
+14
+00:02:01,396 --> 00:02:08,236
+Step 14: Button: Submit. Click Submit to apply what you entered. (Not clicked in this recording.)
+
+15
+00:02:12,579 --> 00:02:18,300
+Step 15: Open Change password. Open Profile menu, then Change password. Change your own password.
+
+16
+00:02:18,859 --> 00:02:23,881
+Step 16: Old password. Enter the password.
+
+17
+00:02:24,411 --> 00:02:29,456
+Step 17: New password. Enter the password.
+
+18
+00:02:29,970 --> 00:02:35,089
+Step 18: Confirm password. Enter the password.
+
+19
+00:02:35,595 --> 00:02:42,428
+Step 19: Button: Submit. Click Submit to apply what you entered. (Not clicked in this recording.)

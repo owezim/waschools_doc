@@ -1,0 +1,35 @@
+1
+00:00:17,147 --> 00:00:24,951
+Step 1: Open Bulk upload teachers. Open Personnel management, Manage teacher, then Bulk upload. Upload many teachers at once from a spreadsheet.
+
+2
+00:00:25,456 --> 00:00:31,044
+Step 2: File upload. Upload the file upload. This field is required.
+
+3
+00:00:31,549 --> 00:00:36,565
+Step 3: Send email. Enter the email address.
+
+4
+00:00:37,067 --> 00:00:43,898
+Step 4: Button: Submit. Click Submit to apply what you entered. (Not clicked in this recording.)
+
+5
+00:00:49,082 --> 00:00:56,697
+Step 5: Open Bulk upload staff. Open Personnel management, Staff, then Bulk upload. Upload many staff members at once from a spreadsheet.
+
+6
+00:00:57,206 --> 00:01:02,489
+Step 6: Roles. Choose the roles. This field is required.
+
+7
+00:01:02,997 --> 00:01:08,584
+Step 7: File upload. Upload the file upload. This field is required.
+
+8
+00:01:09,087 --> 00:01:14,097
+Step 8: Send email. Enter the email address.
+
+9
+00:01:14,600 --> 00:01:21,400
+Step 9: Button: Submit. Click Submit to apply what you entered. (Not clicked in this recording.)

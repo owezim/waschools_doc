@@ -1,0 +1,27 @@
+1
+00:00:16,248 --> 00:00:20,402
+Step 1: Open Student reports. Open Reports, then Student reports.
+
+2
+00:00:20,909 --> 00:00:29,473
+Step 2: Choose a class. Choose the Class section to report on.
+
+3
+00:00:29,986 --> 00:00:39,219
+Step 3: The report. The report lists the class's students. Use the export buttons above the table to download it as Excel or PDF. (Blurred.)
+
+4
+00:00:46,751 --> 00:00:51,801
+Step 4: Exam reports. Reports, Exam reports shows results by exam and class.
+
+5
+00:00:57,905 --> 00:01:03,165
+Step 5: Income report. Reports, Income report lists money received over a period.
+
+6
+00:01:08,169 --> 00:01:12,624
+Step 6: Expense report. Reports, Expense report lists money spent.
+
+7
+00:01:18,187 --> 00:01:25,597
+Step 7: Financial summary. Reports, Financial summary combines income and expenses so you can see the school's overall position.

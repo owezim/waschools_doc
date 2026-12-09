@@ -1,0 +1,27 @@
+1
+00:00:17,512 --> 00:00:22,728
+Step 1: Open Create timetable. Open Academic calendar, Timetable, then Create timetable.
+
+2
+00:00:23,231 --> 00:00:29,294
+Step 2: Starting time. Enter when the first lesson begins, for example 09:00 AM.
+
+3
+00:00:29,800 --> 00:00:34,813
+Step 3: Ending time. Enter when the last lesson ends.
+
+4
+00:00:35,315 --> 00:00:41,484
+Step 4: Timeslot duration. Enter the length of each lesson in minutes, for example 60.
+
+5
+00:00:41,992 --> 00:00:47,478
+Step 5: Generate. Click Generate to build the daily time slots.
+
+6
+00:00:47,986 --> 00:00:54,946
+Step 6: Medium. Choose the medium (for example English) to list the classes of that medium.
+
+7
+00:00:55,454 --> 00:01:06,214
+Step 7: Assign subjects and teachers. Each class section appears as a row, with a column per weekday. Use the Action buttons to assign a subject and teacher to each slot. (Details blurred.)

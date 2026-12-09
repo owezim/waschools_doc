@@ -1,0 +1,75 @@
+1
+00:00:16,201 --> 00:00:36,612
+Step 1: Open School website. Tap the ☰ button at the top right to open the menu. Open Settings, then School website. Control the public website: pages, navigation, branding and publishing.
+
+2
+00:00:37,148 --> 00:00:44,851
+Step 2: Tab: Overview. The Overview tab. Open it to see and change those settings.
+
+3
+00:00:45,356 --> 00:00:53,036
+Step 3: Tab: Branding. The Branding tab. Open it to see and change those settings.
+
+4
+00:00:53,541 --> 00:01:01,703
+Step 4: Tab: Homepage sections. The Homepage sections tab. Open it to see and change those settings.
+
+5
+00:01:02,223 --> 00:01:09,837
+Step 5: Tab: Pages. The Pages tab. Open it to see and change those settings.
+
+6
+00:01:10,367 --> 00:01:17,877
+Step 6: Button: Publish changes. Click Publish changes to apply what you entered. (Not clicked in this recording.)
+
+7
+00:01:25,427 --> 00:01:31,554
+Step 7: Open Website content. Open Settings, then Content. Edit the text and images of website sections.
+
+8
+00:01:32,062 --> 00:01:37,932
+Step 8: Primary color. Fill in the primary color. This field is required.
+
+9
+00:01:38,435 --> 00:01:44,383
+Step 9: Secondary color. Fill in the secondary color. This field is required.
+
+10
+00:01:44,887 --> 00:01:51,338
+Step 10: Primary background colour. Fill in the primary background colour. This field is required.
+
+11
+00:01:51,842 --> 00:01:58,111
+Step 11: Text secondary colour. Fill in the text secondary colour. This field is required.
+
+12
+00:01:58,628 --> 00:02:07,002
+Step 12: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+13
+00:02:11,835 --> 00:02:18,026
+Step 13: Open FAQs. Open Settings, then Faqs. Frequently asked questions shown on the website.
+
+14
+00:02:18,533 --> 00:02:24,087
+Step 14: Title. Enter a short title. This field is required.
+
+15
+00:02:24,593 --> 00:02:30,622
+Step 15: Description. Optionally add a description. This field is required.
+
+16
+00:02:31,143 --> 00:02:38,136
+Step 16: Button: Submit. Click Submit to apply what you entered. (Not clicked in this recording.)
+
+17
+00:02:38,644 --> 00:02:47,937
+Step 17: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+
+18
+00:02:53,111 --> 00:02:59,756
+Step 18: Open Contact enquiries. Open Settings, then Contact inquiry. Messages sent through the website contact form.
+
+19
+00:03:00,268 --> 00:03:09,570
+Step 19: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
