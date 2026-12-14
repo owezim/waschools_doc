@@ -1,35 +1,43 @@
 1
-00:00:19,989 --> 00:00:41,486
+00:00:21,747 --> 00:00:39,591
 Step 1: Open Promote students. Tap the ☰ button at the top right to open the menu. Open Academic management, Students, then Promote students.
 
 2
-00:00:42,012 --> 00:00:52,849
-Step 2: Progress cards. The two cards show how many students in the selected class, and in the whole school, are already promoted or still pending.
+00:00:40,104 --> 00:00:51,039
+Step 2: Progress cards. The cards show how many students are already promoted and how many are still pending, for the class and for the whole school.
 
 3
-00:00:53,352 --> 00:01:02,142
-Step 3: From: session year. Under "From current session" choose the session the students are in now.
+00:00:51,543 --> 00:01:01,625
+Step 3: From: session year. Under "From current session" choose the school year the students are in now, for example 2025/2026.
 
 4
-00:01:02,653 --> 00:01:13,459
+00:01:02,128 --> 00:01:13,163
 Step 4: From: class section. Choose the class being promoted, for example JSS 1 - A. The student list loads.
 
 5
-00:01:13,965 --> 00:01:22,202
-Step 5: Final standard. Tick "Final standard" only for the school's last class, so students graduate instead of moving up.
+00:01:13,666 --> 00:01:21,499
+Step 5: Target session. The Target session fills in automatically with the next school year. You cannot change it.
 
 6
-00:01:22,714 --> 00:01:30,556
-Step 6: Target session. The Target session fills in automatically with the next school year and cannot be changed.
+00:01:22,002 --> 00:01:34,928
+Step 6: Target class: section A only. Choose the class they move into. As a school rule, always promote into section A, for example JSS 2 - A. Do not promote into B or C.
 
 7
-00:01:31,065 --> 00:01:39,641
-Step 7: Target class. Choose the class they move into, for example JSS 2 - A.
+00:01:35,433 --> 00:01:46,065
+Step 7: Every student is ticked. All students in the class are selected for you. Untick anyone who should not move up. (Names are blurred in this recording.)
 
 8
-00:01:40,144 --> 00:01:49,506
-Step 8: Mark each student. For each student set the result, Pass or Fail, and the action, Continue or Leave. Tick the students you want to promote. (Blurred here.)
+00:01:46,567 --> 00:01:55,576
+Step 8: All Pass. Click All Pass to set the result of every ticked student to Pass in one click, instead of choosing it row by row.
 
 9
-00:01:50,010 --> 00:02:00,719
-Step 9: Save changes. Click Save changes to promote the ticked students. Their Current state changes to Promoted. (Not clicked: every student here is already promoted.)
+00:01:56,079 --> 00:02:06,900
+Step 9: All Continue. Click All Continue to set the action of every ticked student to Continue, meaning they carry on in the school. Use Leave for students who are leaving.
+
+10
+00:02:07,403 --> 00:02:21,676
+Step 10: Save changes. Click Save changes. The school asks you to confirm, then the students are moved. Their status changes to Promoted and they appear in the new class for the new session. (Not clicked in this recording.)
+
+11
+00:02:22,179 --> 00:02:33,379
+Step 11: Filter by status. Use the status filter to show only Promoted or only Pending students, so you can see who is left to promote.

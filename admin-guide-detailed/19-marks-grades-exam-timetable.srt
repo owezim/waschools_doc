@@ -1,71 +1,31 @@
 1
-00:00:16,310 --> 00:00:24,872
-Step 1: Open Track exam marks. Open Exam & performance, Offline exam, then Track exam marks. See which marks have been entered and which are still missing.
+00:00:14,025 --> 00:00:22,636
+Step 1: Open Exam timetable. Open Exam & performance, Offline exam, then Timetable. Choose a class section and an exam to see its papers, dates and times.
 
 2
-00:00:25,391 --> 00:00:34,068
-Step 2: Medium. Choose the medium, for example English.
+00:00:23,142 --> 00:00:34,738
+Step 2: Choose the exam. Pick the class section and then the exam, for example First Term Examination, to view its timetable.
 
 3
-00:00:34,579 --> 00:00:43,685
-Step 3: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+00:00:42,868 --> 00:00:52,667
+Step 3: Generate from Manage exam. Timetables are generated from Manage exam. Each exam row has a Generate timetable button in its Action column.
 
 4
-00:01:03,631 --> 00:01:11,897
-Step 4: Open Bulk upload marks. Open Exam & performance, Offline exam, then Bulk upload exam marks. Upload marks for a whole class from a spreadsheet.
+00:00:53,170 --> 00:01:09,005
+Step 4: The generator. Enter the start date, start time, papers per day, minutes per paper, break minutes, total marks and pass mark. Weekends are skipped, so papers fall on weekdays only. Subjects are spread across the days automatically.
 
 5
-00:01:12,400 --> 00:01:18,050
-Step 5: Class section. Choose the class section. This field is required.
+00:01:09,509 --> 00:01:19,718
+Step 5: Preview, then save. Click Preview to see the proposed dates and any warnings. Nothing is stored until you click Save timetable. (Not clicked in this recording.)
 
 6
-00:01:18,553 --> 00:01:23,879
-Step 6: Exams. Choose the exams. This field is required.
+00:01:26,657 --> 00:01:37,301
+Step 6: Track exam marks. Open Track exam marks. Each exam lists its subjects with a status showing whether marks have been submitted or are still missing. (Details blurred.)
 
 7
-00:01:24,383 --> 00:01:29,736
-Step 7: Subject. Choose the subject. This field is required.
+00:01:52,449 --> 00:02:00,698
+Step 7: Bulk upload marks. Upload a whole class's marks from a spreadsheet. Download the sample file first so the columns match.
 
 8
-00:01:30,240 --> 00:01:35,804
-Step 8: File upload. Upload the file upload. This field is required.
-
-9
-00:01:36,312 --> 00:01:43,115
-Step 9: Button: Submit. Click Submit to apply what you entered. (Not clicked in this recording.)
-
-10
-00:01:49,041 --> 00:01:56,557
-Step 10: Open Exam timetable. Open Exam & performance, Offline exam, then Timetable. Set the date, time and room of each exam paper.
-
-11
-00:01:57,072 --> 00:02:02,082
-Step 11: Class section. Choose the class section.
-
-12
-00:02:02,585 --> 00:02:07,611
-Step 12: Exam. Choose the exam.
-
-13
-00:02:08,115 --> 00:02:17,251
-Step 13: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
-
-14
-00:02:24,443 --> 00:02:31,600
-Step 14: Open Grades. Open Exam & performance, then Exam grade. Define the grading scale, for example A = 70 to 100.
-
-15
-00:02:32,104 --> 00:02:37,125
-Step 15: Starting range. Enter the number for starting range.
-
-16
-00:02:37,628 --> 00:02:42,630
-Step 16: Ending range. Enter the number for ending range.
-
-17
-00:02:43,133 --> 00:02:48,129
-Step 17: Grade. Fill in the grade.
-
-18
-00:02:48,637 --> 00:02:55,477
-Step 18: Button: Submit. Click Submit to apply what you entered. (Not clicked in this recording.)
+00:02:05,527 --> 00:02:15,534
+Step 8: Grades. Define the grading scale: each row has a starting range, an ending range and a grade letter. Grades are applied to totals automatically.

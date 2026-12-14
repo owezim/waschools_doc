@@ -1,23 +1,47 @@
 1
-00:00:13,829 --> 00:00:21,788
-Step 1: Open Behaviour categories. Open Personnel management, Behaviour, then Behaviour categories. Group behaviour traits, for example Discipline.
+00:00:15,283 --> 00:00:22,928
+Step 1: Open Behaviour categories. Open Exam & performance, Behaviour, then Behaviour categories. The menu now sits under Exam & performance.
 
 2
-00:00:22,301 --> 00:00:31,434
-Step 2: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+00:00:23,432 --> 00:00:31,659
+Step 2: Two domains. Categories group the traits: Affective Domain and Psychomotor Domain. Both print on the report card.
 
 3
-00:00:35,647 --> 00:00:43,692
-Step 3: Open Behaviour traits. Open Personnel management, Behaviour, then Behaviour traits. Define the traits teachers rate, such as Punctuality.
+00:00:36,728 --> 00:00:42,128
+Step 3: Open Behaviour traits. Open Behaviour traits. These are the qualities teachers rate.
 
 4
-00:00:44,206 --> 00:00:53,309
-Step 4: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+00:00:42,630 --> 00:00:56,079
+Step 4: Affective and psychomotor traits. Affective traits include Punctuality and Leadership; psychomotor traits cover skills such as handwriting and sports. The list shows 20 per page, so use the page numbers to see the rest.
 
 5
-00:00:57,139 --> 00:01:04,744
-Step 5: Open Behaviour rating scales. Open Personnel management, Behaviour, then Behaviour scales. Define the rating scale, for example 1 to 5.
+00:00:59,986 --> 00:01:05,840
+Step 5: Open Behaviour rating scales. The rating scale defines the points, from 1 to 5, and what each means.
 
 6
-00:01:05,247 --> 00:01:14,372
-Step 6: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+00:01:06,343 --> 00:01:12,896
+Step 6: The scale. Five points, where 5 is the best. Ratings print on the report card.
+
+7
+00:01:16,880 --> 00:01:25,690
+Step 7: Open Behaviour records. Open Exam & performance, Behaviour, then Behaviour records. School Admin can enter records, as well as teachers.
+
+8
+00:01:26,194 --> 00:01:32,440
+Step 8: Choose term. Choose the term.
+
+9
+00:01:32,944 --> 00:01:40,619
+Step 9: Choose class. Choose the class.
+
+10
+00:01:41,122 --> 00:01:52,391
+Step 10: Choose section. Choose the class section. The grid of students against traits loads.
+
+11
+00:01:52,894 --> 00:02:08,052
+Step 11: Pre-filled ratings. Empty boxes are filled in for you with a random rating of 4 or 5, highlighted in purple. Change any rating that is not right, then save. Boxes already filled are never overwritten. (Names blurred; nothing saved here.)
+
+12
+00:02:08,554 --> 00:02:15,807
+Step 12: Save records. Click Save to store the ratings. (Not clicked in this recording.)

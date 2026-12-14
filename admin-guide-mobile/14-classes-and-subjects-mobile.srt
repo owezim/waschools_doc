@@ -1,75 +1,47 @@
 1
-00:00:20,403 --> 00:00:43,348
-Step 1: Open Classes. Tap the ☰ button at the top right to open the menu. Open Academic management, Academics, then Class. Create a class by choosing its medium, name, sections and optional stream or shift.
+00:00:17,407 --> 00:00:36,074
+Step 1: Open Class. Tap the ☰ button at the top right to open the menu. Open Academic management, Academics, then Class.
 
 2
-00:00:43,869 --> 00:00:49,154
-Step 2: Name. Enter the name. This field is required.
+00:00:36,587 --> 00:00:41,870
+Step 2: Class name. Enter the class name, for example SS 1.
 
 3
-00:00:49,659 --> 00:00:53,858
-Step 3: Shift (Optional). Choose the shift (optional).
+00:00:42,373 --> 00:00:50,867
+Step 3: Stream. Streams such as Science, Arts and Commercial group senior classes. They also drive the elective groups.
 
 4
-00:00:54,361 --> 00:00:58,538
-Step 4: Stream (Optional). Choose the stream (optional).
+00:00:51,371 --> 00:01:02,446
+Step 4: Sections A, B and C. Tick the sections the class has. Add a new section like C under Academic management, Academics, Section first. Sections of a class share the same subjects.
 
 5
-00:00:59,052 --> 00:01:06,843
-Step 5: Button: Submit. Click Submit to apply what you entered. (Not clicked in this recording.)
+00:01:02,950 --> 00:01:15,376
+Step 5: Keep "Include Terms" off. Warning: if this is ticked, saving the class permanently deletes the class's subjects, exams and online exams for the session. Leave it off unless you really want term-based classes.
 
 6
-00:01:07,347 --> 00:01:16,618
-Step 6: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+00:01:15,879 --> 00:01:30,813
+Step 6: Classes and the trash. Classes are listed here. A class you delete goes to the trash. To remove it for good, open the trash and delete it permanently. A class with exams or subjects must have those cleared first. (Details blurred.)
 
 7
-00:01:24,350 --> 00:01:32,906
-Step 7: Open Syllabus. Open Academic management, Academics, then Syllabus. Upload the syllabus for a subject so teachers and students can read it.
+00:01:36,365 --> 00:01:44,914
+Step 7: Open Class subject. Open Academic management, Academics, then Class subject. Subjects are attached to a class and apply to all of its sections.
 
 8
-00:01:33,410 --> 00:01:38,786
-Step 8: Class. Choose the class. This field is required.
+00:01:45,417 --> 00:01:53,963
+Step 8: Choose the medium. Filter by medium, then use the Action button on a class to edit its subjects.
 
 9
-00:01:39,291 --> 00:01:44,790
-Step 9: Subject. Choose the subject. This field is required.
+00:01:54,467 --> 00:02:11,501
+Step 9: Core and elective subjects. Each subject on a class is either Core, which every student takes, or Elective. Electives are put in groups, for example Science, Arts and Commercial, and a student must take the set number from one group. A subject can sit in only one group per class.
 
 10
-00:01:45,293 --> 00:01:50,843
-Step 10: Title. Enter a short title. This field is required.
+00:02:18,169 --> 00:02:23,919
+Step 10: Open Class section and teachers. Open Academic management, Academics, then Class section & teachers.
 
 11
-00:01:51,347 --> 00:01:58,349
-Step 11: Button: Submit. Click Submit to apply what you entered. (Not clicked in this recording.)
+00:02:24,423 --> 00:02:38,458
+Step 11: Pick a section to assign teachers. Use the Action button on a section to assign its class teacher and, for each subject, the teacher who takes it. Subject teachers are set per section, so section A and B can have different teachers. (Names blurred.)
 
 12
-00:01:58,876 --> 00:02:08,211
-Step 12: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
-
-13
-00:02:20,805 --> 00:02:30,308
-Step 13: Open Class subjects. Open Academic management, Academics, then Class subject. Choose which subjects each class studies, and whether each is compulsory or elective.
-
-14
-00:02:30,812 --> 00:02:37,491
-Step 14: Medium. Choose the medium, for example English.
-
-15
-00:02:37,994 --> 00:02:47,257
-Step 15: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
-
-16
-00:02:53,617 --> 00:03:02,972
-Step 16: Open Class sections and teachers. Open Academic management, Academics, then Class section & teachers. Assign a class teacher and the subject teachers to each class section.
-
-17
-00:03:03,475 --> 00:03:09,967
-Step 17: Class. Choose the class.
-
-18
-00:03:10,471 --> 00:03:15,613
-Step 18: Term. Choose the term.
-
-19
-00:03:16,120 --> 00:03:25,407
-Step 19: Existing records. Records already created are listed here, with actions to edit or delete them. (Details are blurred in this recording.)
+00:02:42,731 --> 00:03:01,787
+Step 12: Assign elective subjects to students. For electives, open Assign elective subject. Pick the class section, then give each student their group. Students do not choose for themselves: the school assigns them. Marks for an elective paper can only be entered once students are assigned.

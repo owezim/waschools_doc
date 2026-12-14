@@ -1,43 +1,43 @@
 1
-00:00:24,375 --> 00:00:29,564
+00:00:16,367 --> 00:00:21,514
 Step 1: Open Manage exam. Open Exam & performance, Offline exam, then Manage exam.
 
 2
-00:00:30,069 --> 00:00:38,037
-Step 2: Exam name. Type a name for the exam, for example First Term Test. (Sample text, not saved.)
+00:00:22,020 --> 00:00:30,417
+Step 2: Exam name. Type the exam name, for example First Term Examination. (Sample text, not saved.)
 
 3
-00:00:38,541 --> 00:00:44,513
-Step 3: Classes. Choose the classes taking the exam, or tick Select all.
+00:00:30,922 --> 00:00:39,032
+Step 3: Classes: tick all. Choose the classes taking the exam, or tick Select all to create the exam for every class at once.
 
 4
-00:00:45,023 --> 00:00:50,079
-Step 4: Term. Choose the term the exam belongs to.
+00:00:39,542 --> 00:00:50,047
+Step 4: Term. Choose the term: First, Second or Third. Each class can have only one exam per term, so create First, Second and Third Term Examination once each.
 
 5
-00:00:50,583 --> 00:00:55,629
-Step 5: Description. Optionally add a short description.
+00:00:50,548 --> 00:01:00,416
+Step 5: Existing exams. The six classes each have First, Second and Third Term Examination listed here, ready for timetables and marks.
 
 6
-00:00:56,136 --> 00:01:04,758
-Step 6: Existing exams. Exams already created are listed below, where you can edit them or publish results.
+00:01:07,757 --> 00:01:15,473
+Step 6: Upload exam marks. Open Upload exam marks. As School Admin you can pick any class section, not only your own.
 
 7
-00:01:12,906 --> 00:01:18,868
-Step 7: Upload exam marks. Open Upload exam marks. First choose the Class section.
+00:01:15,976 --> 00:01:23,145
+Step 7: Choose the exam. Choose the exam you are entering marks for, for example First Term Examination.
 
 8
-00:01:19,371 --> 00:01:24,733
-Step 8: Choose the exam. Choose the exam you are entering marks for.
+00:01:23,649 --> 00:01:31,910
+Step 8: Choose the subject. The subject list shows every paper on that exam. Then click Search to load each student's mark boxes.
 
 9
-00:01:25,235 --> 00:01:31,943
-Step 9: Choose the subject. Choose the subject. Then click Search to load each student's mark box.
+00:01:32,414 --> 00:01:42,222
+Step 9: Mark columns. The columns follow the assessment structure: CA 1 out of 20, CA 2 out of 10 and Exam out of 70, a total of 100. The pass mark is 50.
 
 10
-00:01:32,447 --> 00:01:40,070
-Step 10: Draft or final. Save marks as Draft while you are still working. Submit as final when they are complete.
+00:01:42,725 --> 00:01:53,374
+Step 10: Draft or final. Save as Draft while you are still working, and as final when complete. Marks can be entered on any date: the exam timetable date does not lock entry.
 
 11
-00:01:46,330 --> 00:01:54,682
+00:01:58,129 --> 00:02:06,472
 Step 11: View exam results. Open Exam result and choose the Exam and Class section to see each student's total, grade and position.
